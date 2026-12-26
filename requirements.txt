@@ -1,0 +1,25 @@
+# Core Web Dashboard
+streamlit>=1.40.0
+
+# Data Analysis & Processing
+pandas>=2.2.0
+numpy>=2.0.0
+
+# Excel File Support (.xlsx and .xls)
+openpyxl>=3.1.2
+xlrd>=2.0.1
+
+# Data Visualization
+plotly>=5.24.0
+matplotlib>=3.9.0
+seaborn>=0.13.2
+
+# Database & Environment Configuration
+mysql-connector-python>=9.0.0
+python-dotenv>=1.0.1
+
+# PDF Report Generation
+fpdf2>=2.8.0
+
+# Testing
+pytest>=8.3.0

@@ -1,0 +1,1236 @@
+Admission_ID,Patient_ID,Age,Gender,Admission_Date,Discharge_Date,Medical_Condition,Admission_Type,Hospital_Department,Length_of_Stay_Days,Billing_Amount,Blood_Pressure_Systolic,Readmission_30_Day,Insurance_Provider,Data_Source
+ADM-20882,PAT-10627,58.0,Female,2023-01-01,2023-01-02,Asthma,Emergency,Pulmonology,1.0,,143.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20042,PAT-10589,58.0,Male,2023-01-02,2023-01-05,Diabetes,Emergency,Endocrinology,3.0,5154.9,153.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20940,PAT-10134,65.0,Male,2023-01-02,2023-01-05,Kidney Disease,Urgent,Nephrology,3.0,7665.21,137.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20556,PAT-10154,78.0,Female,2023-01-03,2023-01-11,Pneumonia,Emergency,Emergency Medicine,8.0,19056.24,126.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20583,PAT-10209,76.0,Male,2023-01-03,2023-01-12,Pneumonia,Urgent,Pulmonology,9.0,11914.31,136.0,No,,SYNTHETIC_DEMO
+ADM-20173,PAT-10813,9.0,Other,2023-01-04,2023-01-07,Asthma,Emergency,Emergency Medicine,3.0,4866.27,99.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20175,PAT-10044,69.0,Male,2023-01-05,2023-01-10,Asthma,Emergency,Pulmonology,5.0,10878.79,141.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20578,PAT-10235,70.0,Female,2023-01-05,2023-01-08,Hypertension,Elective,Cardiology,3.0,4669.36,154.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20851,PAT-10667,19.0,Female,2023-01-05,2023-01-08,Asthma,Elective,Pulmonology,3.0,4021.15,95.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20628,PAT-10154,50.0,Female,2023-01-06,2023-01-13,Osteoarthritis,Emergency,Orthopedics,7.0,18526.08,113.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20824,PAT-10371,48.0,Female,2023-01-07,2023-01-10,Hypertension,Urgent,Cardiology,3.0,4539.62,156.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20391,PAT-10199,51.0,Male,2023-01-08,2023-01-11,Diabetes,elective,Endocrinology,3.0,4259.89,136.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21025,PAT-10269,62.0,Male,2023-01-08,2023-01-09,Pneumonia,Urgent,Pulmonology,1.0,1793.59,144.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20431,PAT-10409,72.0,Male,2023-01-09,2023-01-13,Coronary Artery Disease,Emergency,Cardiology,4.0,16633.63,161.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20366,PAT-10553,90.0,Male,2023-01-11,2023-01-16,Kidney Disease,Emergency,Nephrology,5.0,14253.86,157.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20238,PAT-10857,39.0,Female,2023-01-12,2023-01-14,Diabetes,Urgent,Endocrinology,2.0,2592.69,131.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20994,PAT-10292,72.0,Male,2023-01-12,2023-01-15,Osteoarthritis,Elective,Orthopedics,3.0,4605.83,128.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20192,PAT-10691,55.0,Male,2023-01-13,2023-01-17,Asthma,URGENT,Pulmonology,4.0,4945.8,129.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20705,PAT-10046,12.0,Female,2023-01-16,2023-01-21,Appendicitis,Emergency,General Surgery,5.0,15417.04,94.0,No,,SYNTHETIC_DEMO
+ADM-21062,PAT-10546,65.0,Male,2023-01-17,2023-01-22,Coronary Artery Disease,Emergency,Cardiology,5.0,16610.02,152.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21086,PAT-10049,53.0,Female,2023-01-17,2023-01-21,Diabetes,Urgent,Endocrinology,4.0,5421.26,116.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20899,PAT-10067,90.0,Female,2023-01-18,2023-01-22,Pneumonia,Elective,Pulmonology,4.0,6753.34,157.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20216,PAT-10033,66.0,Male,2023-01-20,2023-01-23,Osteoarthritis,Emergency,Emergency Medicine,3.0,7216.51,,No,WellGuard,SYNTHETIC_DEMO
+ADM-20972,PAT-10621,54.0,Female,2023-01-21,2023-01-23,Hypertension,Urgent,Cardiology,2.0,2432.68,131.0,No,,SYNTHETIC_DEMO
+ADM-20606,PAT-10726,,male,2023-01-22,2023-01-26,Diabetes,Urgent,Endocrinology,4.0,6395.05,134.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20587,PAT-10619,74.0,Male,2023-01-25,2023-02-01,Diabetes,Emergency,Endocrinology,7.0,12903.18,151.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20073,PAT-10401,33.0,Male,2023-01-26,2023-01-30,Pneumonia,Elective,Pulmonology,4.0,5853.02,123.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20044,PAT-10917,25.0,Male,2023-01-29,2023-02-01,Asthma,Emergency,Pulmonology,3.0,4482.78,97.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20259,PAT-10326,39.0,Female,2023-01-29,2023-02-01,Appendicitis,Emergency,General Surgery,3.0,9841.1,119.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20503,PAT-10547,63.0,Male,2023-01-29,2023-02-02,Osteoarthritis,Urgent,Orthopedics,4.0,9938.4,137.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20881,PAT-10191,74.0,Female,2023-01-29,2023-01-31,Hypertension,Emergency,Emergency Medicine,2.0,4378.35,150.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20717,PAT-10343,78.0,Female,2023-01-30,2023-02-05,Pneumonia,Emergency,Emergency Medicine,6.0,14015.56,139.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20526,PAT-10818,44.0,Female,2023-01-31,2023-02-07,Pneumonia,Elective,Pulmonology,7.0,10836.27,,No,CareShield,SYNTHETIC_DEMO
+ADM-20724,PAT-10575,26.0,Female,2023-01-31,2023-02-04,Asthma,Emergency,Emergency Medicine,4.0,7859.86,104.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20430,PAT-10152,52.0,Female,2023-02-01,2023-02-03,Osteoarthritis,Urgent,Orthopedics,2.0,4706.25,125.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20742,PAT-10555,63.0,Male,2023-02-01,2023-02-04,Pneumonia,Urgent,Pulmonology,3.0,4575.5,134.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20773,PAT-10215,21.0,Female,2023-02-03,2023-02-04,Anemia,Emergency,Internal Medicine,1.0,1877.09,98.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21011,PAT-10620,60.0,Male,2023-02-04,2023-02-05,Asthma,Emergency,Pulmonology,1.0,1815.32,123.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20138,PAT-10366,19.0,Male,2023-02-06,2023-02-11,Pneumonia,Emergency,Pulmonology,5.0,12403.96,136.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20369,PAT-10925,64.0,Male,2023-02-08,2023-02-12,Osteoarthritis,Emergency,Orthopedics,4.0,11554.96,152.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20817,PAT-10919,85.0,Male,2023-02-08,2023-02-14,Osteoarthritis,Emergency,Emergency Medicine,6.0,,140.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20036,PAT-10839,66.0,Male,2023-02-09,2023-02-13,,Emergency,Emergency Medicine,4.0,9190.07,117.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20146,PAT-10677,73.0,Female,2023-02-09,2023-02-20,Coronary Artery Disease,Elective,Cardiology,11.0,25516.07,139.0,,CareShield,SYNTHETIC_DEMO
+ADM-20537,PAT-10049,64.0,Female,2023-02-10,2023-02-13,Asthma,Urgent,Pulmonology,3.0,4250.6,120.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20585,PAT-10507,51.0,Male,2023-02-10,2023-02-14,Asthma,Urgent,Pulmonology,4.0,6244.71,138.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21151,PAT-10838,49.0,,2023-02-10,2023-02-14,Hypertension,Elective,Cardiology,4.0,6080.68,144.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20618,PAT-10791,81.0,Male,2023-02-11,2023-02-22,Coronary Artery Disease,Emergency,Emergency Medicine,11.0,34304.8,155.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21176,PAT-10570,44.0,Female,2023-02-11,2023-02-14,Diabetes,Emergency,Emergency Medicine,3.0,5403.19,130.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20800,PAT-10196,72.0,Male,2023-02-14,2023-02-18,Hypertension,Urgent,Cardiology,4.0,9407.75,152.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21103,PAT-10739,25.0,Male,2023-02-16,2023-02-19,Pneumonia,Emergency,Emergency Medicine,3.0,7262.0,134.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20405,PAT-10364,56.0,Male,2023-02-18,2023-02-26,Hypertension,,Cardiology,8.0,13973.09,136.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20538,PAT-10140,53.0,Male,2023-02-18,,Osteoarthritis,Emergency,Emergency Medicine,,7786.27,124.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20203,PAT-10066,70.0,Female,2023-02-20,2023-02-22,Coronary Artery Disease,Urgent,Cardiology,2.0,5953.83,144.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20433,PAT-10348,53.0,Male,2023-02-20,2023-02-25,Coronary Artery Disease,Emergency,Cardiology,5.0,21364.92,147.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21020,PAT-10054,83.0,Female,2023-02-20,2023-02-27,Pneumonia,Elective,Pulmonology,7.0,10487.38,146.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20574,PAT-10786,63.0,Male,2023-02-21,2023-03-08,Diabetes,Urgent,Endocrinology,15.0,23431.94,152.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20145,PAT-10095,54.0,Male,2023-02-22,2023-02-23,Asthma,Emergency,Pulmonology,1.0,1703.68,121.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21034,PAT-10155,74.0,Male,2023-02-22,2023-02-25,Asthma,Emergency,Emergency Medicine,3.0,5253.13,141.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-21039,PAT-10826,,Male,2023-02-22,2023-02-24,Diabetes,Urgent,Endocrinology,2.0,3127.03,144.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20576,PAT-10693,35.0,Male,2023-02-23,2023-02-25,Diabetes,Elective,Endocrinology,2.0,3488.17,149.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20610,PAT-10300,47.0,Female,2023-02-24,2023-02-28,Pneumonia,Emergency,Pulmonology,4.0,10611.36,104.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20666,PAT-10102,35.0,Female,2023-02-24,2023-02-27,Migraine,Emergency,Neurology,3.0,5831.33,134.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20176,PAT-10352,30.0,Male,2023-02-25,2023-03-01,Asthma,Emergency,Pulmonology,4.0,6727.07,89.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20484,PAT-10824,87.0,Female,2023-02-26,2023-03-04,Coronary Artery Disease,Emergency,Cardiology,6.0,23238.44,153.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20082,PAT-10479,58.0,Female,2023-02-27,2023-03-04,Osteoarthritis,Emergency,Emergency Medicine,5.0,13923.87,130.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20607,PAT-10450,93.0,Female,2023-02-27,2023-03-03,Coronary Artery Disease,Emergency,Emergency Medicine,4.0,15578.65,166.0,,MediPrime,SYNTHETIC_DEMO
+ADM-20342,PAT-10094,64.0,Male,2023-02-28,2023-03-02,Diabetes,,Endocrinology,2.0,3264.83,146.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21100,PAT-10146,32.0,Male,2023-02-28,2023-03-02,Migraine,Urgent,Neurology,2.0,2321.65,122.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20460,PAT-10694,70.0,Male,2023-03-02,2023-03-08,Hypertension,Urgent,Cardiology,6.0,11924.39,147.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21109,PAT-10511,56.0,Male,2023-03-05,2023-03-07,Migraine,Emergency,Emergency Medicine,2.0,2944.69,120.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21029,PAT-10938,85.0,Male,2023-03-06,,Diabetes,Elective,Endocrinology,,5089.8,154.0,No,,SYNTHETIC_DEMO
+ADM-21160,PAT-10195,38.0,Male,2023-03-07,2023-03-20,,Urgent,Orthopedics,13.0,29163.88,112.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20519,PAT-10450,62.0,Female,2023-03-08,2023-03-15,Osteoarthritis,Urgent,Orthopedics,7.0,11595.45,125.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20865,PAT-10194,32.0,Female,2023-03-09,2023-03-14,Osteoarthritis,Elective,Orthopedics,5.0,9468.14,119.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20555,PAT-10650,59.0,Male,2023-03-10,2023-03-12,Hypertension,Emergency,Cardiology,2.0,2724.09,155.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20872,PAT-10312,73.0,Male,2023-03-10,2023-03-23,Coronary Artery Disease,Emergency,Cardiology,13.0,48102.15,164.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20255,PAT-10705,27.0,male,2023-03-11,,Asthma,Emergency,Pulmonology,,11714.18,123.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20860,PAT-10120,57.0,Female,2023-03-11,2023-03-15,Diabetes,Urgent,Endocrinology,4.0,6955.77,147.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20952,PAT-10898,54.0,Male,2023-03-12,2023-03-15,Hypertension,Emergency,Cardiology,3.0,6007.22,160.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21007,PAT-10566,36.0,Female,2023-03-12,2023-03-19,Appendicitis,Urgent,General Surgery,7.0,18339.49,107.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21122,PAT-10481,59.0,Male,2023-03-12,2023-03-25,Coronary Artery Disease,Elective,Cardiology,13.0,30200.58,148.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21002,PAT-10886,22.0,Male,2023-03-15,2023-03-17,Migraine,Emergency,Neurology,2.0,3101.64,115.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21146,PAT-10708,73.0,Female,2023-03-16,2023-03-18,Diabetes,Emergency,,2.0,4049.01,,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21123,PAT-10054,83.0,Female,2023-03-17,2023-03-18,Migraine,Emergency,Neurology,1.0,1541.6,149.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20125,PAT-10889,51.0,Male,2023-03-18,2023-03-19,Coronary Artery Disease,Urgent,Cardiology,1.0,2953.03,146.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20652,PAT-10798,83.0,Male,2023-03-18,2023-03-24,Osteoarthritis,Urgent,Orthopedics,6.0,14449.36,140.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20746,PAT-10895,63.0,Female,2023-03-18,2023-03-19,Diabetes,Urgent,Endocrinology,1.0,1586.88,145.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21087,PAT-10228,46.0,Female,2023-03-18,2023-03-21,Migraine,Elective,Neurology,3.0,4744.36,158.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20372,PAT-10958,49.0,Female,2023-03-19,2023-03-22,Anemia,Urgent,Internal Medicine,3.0,4673.34,116.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20609,PAT-10687,34.0,Male,2023-03-21,2023-03-24,Diabetes,Emergency,Emergency Medicine,3.0,5379.79,125.0,No,,SYNTHETIC_DEMO
+ADM-20159,PAT-10552,78.0,Male,2023-03-22,2023-03-23,Osteoarthritis,Elective,Orthopedics,1.0,2082.27,150.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20237,PAT-10696,22.0,Female,2023-03-22,2023-03-29,Kidney Disease,Elective,Nephrology,7.0,14437.43,139.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20079,PAT-10478,36.0,Female,2023-03-26,2023-03-28,Anemia,Emergency,Emergency Medicine,2.0,4050.72,125.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20762,PAT-10206,85.0,Male,2023-03-26,,Diabetes,Urgent,Endocrinology,,3726.7,149.0,,WellGuard,SYNTHETIC_DEMO
+ADM-20623,PAT-10389,42.0,Male,2023-03-28,2023-03-31,Asthma,Elective,Pulmonology,3.0,3500.19,114.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-21161,PAT-10229,7.0,Female,2023-03-29,2023-04-03,Anemia,Urgent,Internal Medicine,5.0,5496.58,99.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20178,PAT-10224,61.0,Female,2023-03-31,2023-04-02,Diabetes,Urgent,Endocrinology,2.0,3786.91,117.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20911,PAT-10422,22.0,Male,2023-03-31,2023-04-06,Pneumonia,Emergency,Emergency Medicine,6.0,15134.06,100.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21048,PAT-10850,66.0,Female,2023-03-31,2023-04-08,Coronary Artery Disease,Emergency,Emergency Medicine,8.0,33262.1,157.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20064,PAT-10657,58.0,Female,2023-04-02,2023-04-03,Diabetes,Elective,Endocrinology,1.0,1659.7,154.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20649,PAT-10628,,Male,2023-04-03,2023-04-08,Asthma,Emergency,Pulmonology,5.0,9195.18,108.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20107,PAT-10338,73.0,Female,2023-04-05,2023-04-11,Coronary Artery Disease,Emergency,Cardiology,6.0,26210.36,168.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20721,PAT-10801,27.0,Female,2023-04-05,2023-04-08,Anemia,Emergency,Internal Medicine,3.0,4306.5,115.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20787,PAT-10515,69.0,Male,2023-04-05,2023-04-09,Hypertension,Emergency,Emergency Medicine,4.0,11719.95,164.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21155,PAT-10576,49.0,Female,2023-04-05,2023-04-11,Diabetes,Elective,Endocrinology,6.0,9970.39,142.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20552,PAT-10502,37.0,Female,2023-04-07,2023-04-08, Anemia ,Urgent,Internal Medicine,1.0,1005.47,122.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21180,PAT-10174,45.0,Female,2023-04-07,2023-04-10,Hypertension,Emergency,Cardiology,3.0,6830.92,138.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20836,PAT-10530,54.0,Male,2023-04-11,2023-04-17,Diabetes,Urgent,Endocrinology,6.0,8365.65,150.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20287,PAT-10685,40.0,Female,2023-04-12,2023-04-14,Asthma,Urgent,Pulmonology,2.0,2741.76,107.0,,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20870,PAT-10830,38.0,Male,2023-04-16,2023-04-17,Migraine,Elective,Neurology,1.0,1373.88,112.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21102,PAT-10317,86.0,Male,2023-04-17,2023-04-28,Coronary Artery Disease,Emergency,Cardiology,11.0,52765.63,144.0,No,,SYNTHETIC_DEMO
+ADM-21035,PAT-10880,14.0,Female,2023-04-18,2023-04-27,Pneumonia,Emergency,Emergency Medicine,9.0,24316.07,93.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-21119,PAT-10738,19.0,Male,2023-04-18,2023-04-19,Migraine,Elective,,1.0,1209.16,114.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21120,PAT-10600,69.0,Female,2023-04-20,2023-04-25,Diabetes,Emergency,Endocrinology,5.0,10547.22,139.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20515,PAT-10207,67.0,Male,2023-04-23,2023-04-25,Asthma,Emergency,Pulmonology,2.0,3772.27,118.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20621,PAT-10575,84.0,Female,2023-04-23,2023-04-29,Diabetes,Emergency,Endocrinology,6.0,14744.6,155.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20700,PAT-10698,22.0,Female,2023-04-24,2023-04-25,Appendicitis,ELECTIVE,General Surgery,1.0,1577.79,110.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21115,PAT-10048,49.0,Male,2023-04-25,2023-05-01,Hypertension,Emergency,Emergency Medicine,6.0,12478.22,141.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21092,PAT-10841,30.0,Male,2023-04-26,2023-04-30,Kidney Disease,Elective,Nephrology,4.0,8354.95,148.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20009,PAT-10411,69.0,Female,2023-04-27,2023-05-01,Coronary Artery Disease,Urgent,Cardiology,4.0,9390.57,124.0,Yes,,SYNTHETIC_DEMO
+ADM-20863,PAT-10186,62.0,Female,2023-04-27,2023-05-02,Diabetes,Emergency,Endocrinology,5.0,8176.78,137.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20454,PAT-10607,61.0,Female,2023-04-28,2023-04-30,Asthma,Elective,Pulmonology,2.0,2265.73,121.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20638,PAT-10813,65.0,Other,2023-04-29,2023-05-08,Kidney Disease,Urgent,Nephrology,9.0,17704.28,139.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20025,PAT-10863,81.0,Female,2023-04-30,2023-05-08,Hypertension,Emergency,Cardiology,8.0,16809.17,,No,MediPrime,SYNTHETIC_DEMO
+ADM-20915,PAT-10473,64.0,Male,2023-05-01,2023-05-05,Hypertension,Urgent,Cardiology,4.0,6708.85,143.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20150,PAT-10255,56.0,Male,2023-05-02,2023-05-13,Kidney Disease,Urgent,Nephrology,11.0,25265.18,162.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20077,PAT-10477,61.0,Male,2023-05-03,2023-05-13,Kidney Disease,Emergency,Emergency Medicine,10.0,30177.08,143.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20903,PAT-10894,20.0,Male,2023-05-04,2023-05-06,Anemia,Urgent,Internal Medicine,2.0,3225.32,98.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20963,PAT-10408,18.0,Female,2023-05-04,2023-05-13,Osteoarthritis,Emergency,Orthopedics,9.0,25908.36,111.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20390,PAT-10506,78.0,Female,2023-05-05,2023-05-07,Osteoarthritis,Emergency,Orthopedics,2.0,6379.36,156.0,,MediPrime,SYNTHETIC_DEMO
+ADM-20624,PAT-10637,25.0,Female,2023-05-05,2023-05-12,Appendicitis,Urgent,General Surgery,7.0,11295.17,125.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21194,PAT-10521,2.0,Female,2023-05-06,2023-05-10,Diabetes,,Endocrinology,4.0,5580.56,,No,CareShield,SYNTHETIC_DEMO
+ADM-20266,PAT-10933,59.0,Male,2023-05-07,2023-05-09,Coronary Artery Disease,Emergency,Cardiology,2.0,6741.31,156.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20058,PAT-10661,32.0,Male,2023-05-09,2023-05-11,Appendicitis,Emergency,Emergency Medicine,2.0,7603.7,127.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20862,PAT-10854,36.0,Female,2023-05-12,2023-05-13,Appendicitis,Urgent,General Surgery,1.0,2652.07,131.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20686,PAT-10051,17.0,Male,2023-05-14,2023-05-17,Appendicitis,Emergency,Emergency Medicine,3.0,8404.92,87.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20239,PAT-10059,69.0,Male,2023-05-15,2023-05-20,Kidney Disease,Elective,Nephrology,5.0,11801.35,143.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20593,PAT-10611,57.0,Female,invalid_date,2023-05-20,Hypertension,Elective,Cardiology,5.0,6787.73,155.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20620,PAT-10095,6.0,Male,2023-05-15,2023-05-17,Migraine,Urgent,Neurology,2.0,2871.87,100.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21097,PAT-10706,70.0,Female,2023-05-16,2023-05-20,Coronary Artery Disease,Urgent,Cardiology,4.0,10403.08,154.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20054,PAT-10732,64.0,Male,2023-05-17,2023-05-20,Hypertension,Elective,,3.0,5601.41,156.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20569,PAT-10213,47.0,Male,2023-05-17,2023-05-23,,Elective,Cardiology,6.0,13505.85,142.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20254,PAT-10326,64.0,Female,2023-05-18,2023-05-23,Diabetes,Emergency,Endocrinology,5.0,9336.71,128.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20053,PAT-10135,70.0,Female,2023-05-19,2023-05-21,Hypertension,Emergency,Emergency Medicine,2.0,4875.2,149.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20311,PAT-10901,27.0,Male,2023-05-21,2023-05-25,Appendicitis,Urgent,General Surgery,4.0,7568.05,97.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20876,PAT-10263,55.0,Male,2023-05-21,2023-05-25,Hypertension,Emergency,Emergency Medicine,4.0,8197.36,127.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20976,PAT-10319,19.0,Male,2023-05-21,2023-05-24,Diabetes,Elective,Endocrinology,3.0,3792.33,121.0,,WellGuard,SYNTHETIC_DEMO
+ADM-20308,PAT-10020,77.0,Female,2023-05-22,2023-05-25,Osteoarthritis,Urgent ,Orthopedics,3.0,7505.54,148.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20841,PAT-10450,57.0,Female,2023-05-22,2023-05-24,Migraine,Emergency,Neurology,2.0,3111.2,110.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20247,PAT-10181,32.0,Female,2023-05-23,2023-05-24,Asthma,Urgent,Pulmonology,1.0,1484.63,121.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21064,PAT-10542,11.0,Female,2023-05-23,2023-05-26,Anemia,Urgent,Internal Medicine,3.0,2684.77,85.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20139,PAT-10318,42.0,Female,2023-05-24,,Hypertension,Urgent,Cardiology,,2629.68,153.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20563,PAT-10397,50.0,Female,2023-05-26,2023-05-30,Osteoarthritis,Emergency,Emergency Medicine,4.0,9141.73,128.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21193,PAT-10455,83.0,Male,2023-05-26,2023-05-28,Migraine,Emergency,Emergency Medicine,2.0,3994.09,126.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20105,PAT-10144,22.0,Female,2023-05-27,2023-05-28,Migraine,Elective,Neurology,1.0,1107.77,104.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21059,PAT-10918,63.0,Male,2023-05-27,2023-05-31,Hypertension,Emergency,Cardiology,4.0,6190.19,136.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20189,PAT-10584,44.0,Male,2023-05-30,2023-05-31,Migraine,Emergency,Emergency Medicine,1.0,1471.35,139.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20249,PAT-10805,54.0,Male,2023-05-30,2023-05-31,Diabetes,Emergency,Endocrinology,1.0,,128.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20078,PAT-10897,28.0,Male,2023-06-01,2023-06-04,Appendicitis,Urgent,General Surgery,3.0,7993.89,100.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20464,PAT-10226,3.0,Female,2023-06-02,2023-06-05,Asthma,Emergency,Pulmonology,3.0,3887.31,99.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20641,PAT-10562,68.0,Male,02/06/2023,2023-06-05,Coronary Artery Disease,Emergency,Cardiology,3.0,8426.28,143.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20017,PAT-10764,64.0,Male,2023-06-04,2023-06-08,Osteoarthritis,Elective,Orthopedics,4.0,7270.88,149.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20804,PAT-10720,53.0,Female,2023-06-04,2023-06-09,Pneumonia,Urgent,Pulmonology,5.0,8562.62,122.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20868,PAT-10266,81.0,Male,2023-06-04,2023-06-06,Kidney Disease,Elective,Nephrology,2.0,4188.14,144.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20076,PAT-10868,60.0,Female,2023-06-05,2023-06-08,Coronary Artery Disease,Urgent,Cardiology,3.0,8279.47,145.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20627,PAT-10887,71.0,Male,2023-06-06,2023-06-07,Osteoarthritis,Elective,Orthopedics,1.0,1955.7,144.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20888,PAT-10069,49.0,Male,2023-06-06,2023-06-07,Diabetes,Urgent,Endocrinology,1.0,1486.72,122.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21157,PAT-10645,48.0,Female,2023-06-06,2023-06-10,Migraine,Emergency,Neurology,4.0,7303.04,133.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20725,PAT-10060,76.0,Male,2023-06-09,2023-06-12,Anemia,Emergency,Emergency Medicine,3.0,5810.95,139.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20771,PAT-10102,36.0,Female,2023-06-09,2023-06-11,Anemia,Emergency,Internal Medicine,2.0,2825.91,113.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20919,PAT-10927,89.0,Male,2023-06-09,2023-06-12,Kidney Disease,Emergency,Nephrology,3.0,9162.66,144.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20726,PAT-10281,51.0,Male,2023-06-10,,Hypertension,Elective,Cardiology,,7282.36,141.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20763,PAT-10406,17.0,Female,2023-06-10,2023-06-15,Appendicitis,Urgent,General Surgery,5.0,16234.53,115.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20819,PAT-10188,39.0,Male,2023-06-11,2023-06-21,Anemia,Emergency,Internal Medicine,10.0,17802.47,107.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20120,PAT-10817,,Female,2023-06-12,2023-06-15,Migraine,Urgent,Neurology,3.0,4518.54,,No,MediPrime,SYNTHETIC_DEMO
+ADM-20971,PAT-10590,83.0,Male,2023-06-12,2023-06-17,Diabetes,Emergency,Endocrinology,5.0,10142.48,159.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20478,PAT-10486,9.0,Male,2023-06-13,2023-06-16,,Urgent,Internal Medicine,3.0,3924.64,86.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20960,PAT-10856,38.0,Male,2023-06-13,2023-06-14,Migraine,Elective,Neurology,1.0,1149.08,115.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20281,PAT-10163,57.0,Male,2023-06-14,2023-06-16,Migraine,Emergency,Emergency Medicine,2.0,3451.71,121.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20442,PAT-10844,52.0,Male,2023-06-17,2023-06-21,Osteoarthritis,Urgent,Orthopedics,4.0,8858.86,122.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20240,PAT-10959,76.0,Female,2023-06-18,2023-06-30,Pneumonia,Emergency,,12.0,23852.29,114.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20336,PAT-10118,59.0,Female,2023-06-18,2023-06-22,Anemia,Emergency,Internal Medicine,4.0,7100.56,131.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20968,PAT-10311,60.0,Male,2023-06-18,2023-06-19,,Elective,Pulmonology,1.0,2037.66,138.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20663,PAT-10179,53.0,Female,2023-06-19,2023-06-22,Diabetes,Emergency,Emergency Medicine,3.0,4510.14,128.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20060,PAT-10923,57.0,Female,2023-06-20,2023-06-24,Kidney Disease,Emergency,Nephrology,4.0,11919.43,143.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21135,PAT-10922,77.0,Female,2023-06-20,2023-06-24,Coronary Artery Disease,Urgent,Cardiology,4.0,13072.29,157.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20071,PAT-10040,68.0,Female,2023-06-22,2023-06-27,Coronary Artery Disease,Urgent,Cardiology,5.0,16165.59,133.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20362,PAT-10924,20.0,Female,2023-06-22,2023-06-23,Asthma,Elective,Pulmonology,1.0,1631.13,,No,WellGuard,SYNTHETIC_DEMO
+ADM-20840,PAT-10224,68.0,Female,2023-06-22,2023-06-26,Osteoarthritis,Elective,Orthopedics,4.0,9963.4,158.0,,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20361,PAT-10148,43.0,Female,2023-06-23,2023-06-26,Anemia,Elective,Internal Medicine,3.0,3861.23,112.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20449,PAT-10953,59.0,Male,2023-06-24,2023-06-25,Diabetes,Urgent,Endocrinology,1.0,1676.7,139.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20322,PAT-10541,51.0,Other,2023-06-25,2023-07-01,Pneumonia,Urgent,Pulmonology,6.0,10587.34,130.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20734,PAT-10750,45.0,Female,2023-06-25,2023-07-01,Pneumonia,Urgent,Pulmonology,6.0,10311.55,118.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20384,PAT-10317,52.0,Male,2023-06-26,2023-07-03,Diabetes,Urgent,Endocrinology,7.0,13321.65,143.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20462,PAT-10833,76.0,Male,2023-06-26,2023-06-28,Hypertension,Urgent,Cardiology,2.0,3212.0,151.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20808,PAT-10688,59.0,Female,2023-06-29,2023-06-30,Hypertension,Urgent,Cardiology,1.0,1646.05,135.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20507,PAT-10360,58.0,Female,2023-06-30,2023-07-12,Kidney Disease,Urgent,Nephrology,12.0,25846.85,147.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21077,PAT-10665,58.0,,2023-07-01,2023-07-04,Pneumonia,Emergency,Pulmonology,3.0,7318.01,138.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20109,PAT-10018,58.0,Male,2023-07-02,2023-07-05,Osteoarthritis,Emergency,Orthopedics,3.0,9972.33,143.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20404,PAT-10598,82.0,Female,2023-07-02,2023-07-03,Diabetes,Elective,Endocrinology,1.0,1316.02,,No,CareShield,SYNTHETIC_DEMO
+ADM-20397,PAT-10895,40.0,Female,2023-07-03,2023-07-05,Osteoarthritis,Urgent,Orthopedics,2.0,4488.81,124.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20461,PAT-10128,76.0,Male,2023-07-04,2023-07-05,Coronary Artery Disease,Elective,Cardiology,1.0,2821.56,122.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20603,PAT-10682,47.0,Male,2023-07-06,2023-07-15,Kidney Disease,Urgent,Nephrology,9.0,20133.98,,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20907,PAT-10139,66.0,Female,2023-07-06,2023-07-09,Pneumonia,Emergency,Pulmonology,3.0,5552.3,124.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20901,PAT-10385,63.0,Male,2023-07-07,2023-07-16,Coronary Artery Disease,Emergency,Emergency Medicine,9.0,28024.18,150.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20605,PAT-10631,71.0,Female,2023-07-08,2023-07-15,Pneumonia,Emergency,Pulmonology,7.0,15980.54,137.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21083,PAT-10138,61.0,Female,2023-07-09,2023-07-13,Kidney Disease,Elective,Nephrology,4.0,9795.15,149.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20481,PAT-10114,,Female,2023-07-11,2023-07-14,Migraine,Urgent,Neurology,3.0,5091.53,101.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20511,PAT-10951,38.0,Female,2023-07-11,,Pneumonia,Elective,,,5117.45,122.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20575,PAT-10947,59.0,Female,2023-07-11,2023-07-13,Hypertension,Urgent,Cardiology,2.0,3680.05,155.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20602,PAT-10030,21.0,Female,2023-07-11,2023-07-13,Asthma,Urgent,Pulmonology,2.0,2641.29,137.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20964,PAT-10785,55.0,Other,2023-07-11,2023-07-15,Anemia,Emergency,Emergency Medicine,4.0,5296.7,102.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20039,PAT-10717,38.0,Female,2023-07-12,2023-07-15,Hypertension,Urgent,Cardiology,3.0,4534.11,151.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20917,PAT-10703,35.0,Male,2023-07-12,2023-07-16,Anemia,Emergency,Internal Medicine,4.0,7294.8,97.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20227,PAT-10399,49.0,Male,2023-07-13,2023-07-15,Appendicitis,Emergency,General Surgery,2.0,5509.89,130.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20954,PAT-10413,59.0,Male,2023-07-13,2023-07-15,Hypertension,Emergency,Cardiology,2.0,4898.16,161.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20679,PAT-10129,59.0,Male,2023-07-14,2023-07-19,Hypertension,Emergency,Cardiology,5.0,10451.55,146.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-21032,PAT-10517,63.0,Male,2023-07-14,2023-07-17,Appendicitis,Urgent,General Surgery,3.0,,138.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20532,PAT-10496,45.0,Female,2023-07-15,2023-07-24,Pneumonia,Elective,Pulmonology,9.0,13919.1,,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20854,PAT-10899,77.0,Male,2023-07-15,2023-07-20,Pneumonia,Emergency,Pulmonology,5.0,8638.69,119.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20857,PAT-10115,73.0,Male,2023-07-15,,Hypertension,Elective,Cardiology,,1530.8,142.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20709,PAT-10335,20.0,Male,2023-07-17,2023-07-19,Appendicitis,Elective,General Surgery,2.0,4647.56,121.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20196,PAT-10865,57.0,Male,2023-07-18,2023-07-21,Anemia,Emergency,Emergency Medicine,3.0,5232.99,126.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-21050,PAT-10484,24.0,Male,2023-07-20,2023-07-22,Hypertension,Elective,Cardiology,2.0,3240.73,133.0,,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21147,PAT-10858,8.0,Female,2023-07-20,2023-07-29,Anemia,Elective,Internal Medicine,9.0,10970.14,104.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20197,PAT-10787,14.0,Female,2023-07-21,2023-07-25,Appendicitis,Emergency,General Surgery,4.0,13098.15,111.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20303,PAT-10821,71.0,Male,2023-07-22,2023-07-26,Pneumonia,Emergency,Pulmonology,4.0,10612.29,130.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20340,PAT-10518,56.0,Female,2023-07-25,2023-07-29,Coronary Artery Disease,Emergency,Cardiology,4.0,13436.77,142.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20814,PAT-10926,59.0,Male,2023-07-26,2023-07-23,Hypertension,Elective,Cardiology,-3.0,10422.71,150.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20388,PAT-10087,82.0,Female,2023-07-27,2023-07-30,Hypertension,Urgent,Cardiology,3.0,5055.78,,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20784,PAT-10192,79.0,Male,2023-07-27,2023-08-10,Coronary Artery Disease,Emergency,Emergency Medicine,14.0,42937.63,139.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20029,PAT-10774,29.0,Female,2023-07-28,2023-07-30,Appendicitis,Emergency,Emergency Medicine,2.0,7849.9,128.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20438,PAT-10072,71.0,Male,2023-07-28,2023-08-03,hypertension,Urgent,Cardiology,6.0,12286.86,,No,MediPrime,SYNTHETIC_DEMO
+ADM-20637,PAT-10501,63.0,Female,2023-07-28,2023-07-30,,Emergency,Pulmonology,2.0,3160.68,152.0,,WellGuard,SYNTHETIC_DEMO
+ADM-20151,PAT-10870,56.0,Male,2023-07-29,2023-08-02,Appendicitis,Urgent,General Surgery,4.0,10965.48,122.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20788,PAT-10934,67.0,Female,2023-07-29,2023-08-02,Hypertension,Urgent,Cardiology,4.0,5855.23,157.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20577,PAT-10600,69.0,Female,2023-07-30,2023-08-02,Hypertension,Emergency,Cardiology,3.0,6336.42,156.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20859,PAT-10527,52.0,Female,2023-07-30,2023-07-31,Anemia,elective,Internal Medicine,1.0,1174.95,122.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20629,PAT-10587,65.0,Male,2023-07-31,2023-08-04,Coronary Artery Disease,Elective,Cardiology,4.0,8696.28,137.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20918,PAT-10581,,Female,2023-07-31,2023-08-02,Migraine,Elective,Neurology,2.0,2018.97,,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20116,PAT-10835,42.0,Female,2023-08-01,2023-08-04,Migraine,Emergency,Neurology,3.0,3504.71,106.0,,WellGuard,SYNTHETIC_DEMO
+ADM-20660,PAT-10088,63.0,Male,2023-08-01,2023-08-14,Kidney Disease,Emergency,Nephrology,13.0,39045.9,140.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20969,PAT-10167,52.0,,2023-08-01,2023-08-03,Hypertension,Elective,Cardiology,2.0,2807.52,148.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21088,PAT-10817,73.0,Female,2023-08-03,2023-08-07,Hypertension,Emergency,Cardiology,4.0,8128.38,148.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20415,PAT-10513,71.0,Male,2023-08-04,2023-08-14,Coronary Artery Disease,Emergency,Cardiology,10.0,31935.95,152.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20838,PAT-10414,33.0,Female,2023-08-05,2023-08-08,Appendicitis,Urgent,General Surgery,3.0,8324.42,118.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20436,PAT-10540,62.0,Female,2023-08-06,2023-08-12,Coronary Artery Disease,,Cardiology,6.0,25771.58,151.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20928,PAT-10543,46.0,Female,2023-08-06,2023-08-07,Migraine,Emergency,Neurology,1.0,1539.03,,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20041,PAT-10175,57.0,Male,2023-08-08,2023-08-14,Diabetes,Emergency,Endocrinology,6.0,11197.63,135.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20874,PAT-10524,33.0,Female,2023-08-08,2023-08-11,Appendicitis,Urgent,General Surgery,3.0,8797.14,114.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20648,PAT-10104,68.0,,2023-08-09,2023-08-13,Diabetes,Urgent,Endocrinology,4.0,6538.39,137.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20802,PAT-10777,72.0,Female,invalid_date,2023-08-10,Kidney Disease,Urgent,Nephrology,1.0,3010.16,193.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20141,PAT-10074,25.0,Male,2023-08-10,2023-08-16,Appendicitis,Emergency,General Surgery,6.0,24818.29,99.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20251,PAT-10058,41.0,Female,2023-08-10,2023-08-18,,Emergency,Endocrinology,8.0,17061.25,128.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20750,PAT-10701,63.0,Male,2023-08-12,2023-08-19,Coronary Artery Disease,Emergency,Cardiology,7.0,19713.43,154.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20021,PAT-10182,41.0,Female,2023-08-15,2023-08-18,Appendicitis,Emergency,General Surgery,3.0,10461.6,115.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20779,PAT-10217,56.0,Male,2023-08-16,2023-08-22,Osteoarthritis,Emergency,Orthopedics,6.0,20513.59,116.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20202,PAT-10784,68.0,Female,2023-08-17,,HYPERTENSION,Emergency,Cardiology,,18512.97,163.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20378,PAT-10699,55.0,Female,2023-08-17,2023-08-21,Hypertension,Urgent,Cardiology,4.0,7250.16,157.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21116,PAT-10916,55.0,Female,2023-08-18,2023-08-20,Asthma,Elective,Pulmonology,2.0,2249.5,152.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21065,PAT-10653,69.0,Female,2023-08-19,2023-08-21,Diabetes,Elective,Endocrinology,2.0,3225.51,134.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20685,PAT-10892,65.0,Female,2023-08-20,2023-08-27,Pneumonia,Emergency,Pulmonology,7.0,18736.22,138.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20396,PAT-10647,54.0,,2023-08-22,2023-08-25,Osteoarthritis,Elective,Orthopedics,3.0,6581.76,123.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20169,PAT-10443,80.0,Female,2023-08-23,2023-08-29,Kidney Disease,Elective,Nephrology,6.0,14656.72,139.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20528,PAT-10639,61.0,Female,2023-08-23,2023-08-24,Kidney Disease,Emergency,Nephrology,1.0,3345.32,140.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20048,PAT-10507,35.0,Male,2023-08-24,2023-08-25,Migraine,URGENT,Neurology,1.0,1072.98,126.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21056,PAT-10261,9.0,Male,2023-08-24,2023-08-27,Asthma,Emergency,Pulmonology,3.0,5445.92,103.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20327,PAT-10006,50.0,Female,2023-08-25,2023-08-26,Anemia,Elective,Internal Medicine,1.0,1432.68,124.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20310,PAT-10634,32.0,Male,2023-08-26,2023-08-31,Migraine,,Neurology,5.0,8355.62,114.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20413,PAT-10879,44.0,Female,2023-08-26,2023-08-28,Pneumonia,Elective,Pulmonology,2.0,3857.97,127.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20008,PAT-10781,73.0,Male,2023-08-27,2023-08-31,Diabetes,Urgent,Endocrinology,4.0,6314.77,177.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20554,PAT-10309,59.0,Male,2023-08-27,2023-08-30,Migraine,Elective,Neurology,3.0,,140.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20401,PAT-10591,63.0,Female,2023-08-28,2023-09-02,Hypertension,Elective,Cardiology,5.0,7390.54,161.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20781,PAT-10678,32.0,Female,2023-08-29,2023-09-02,Migraine,Emergency,Neurology,4.0,6285.75,127.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20297,PAT-10695,53.0,Female,2023-08-31,2023-09-04,Diabetes,Urgent,Endocrinology,4.0,6093.54,145.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20476,PAT-10796,79.0,Male,2023-09-02,2023-09-12,Coronary Artery Disease,Urgent,Cardiology,10.0,27041.1,164.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21175,PAT-10656,64.0,Male,2023-09-02,2023-09-04,Kidney Disease,Emergency,Nephrology,2.0,5349.74,130.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20382,PAT-10098,61.0,Male,2023-09-03,2023-09-07,Kidney Disease,Elective,Nephrology,4.0,,144.0,No,,SYNTHETIC_DEMO
+ADM-20630,PAT-10432,30.0,Female,2023-09-03,2023-09-06,Appendicitis,Elective,General Surgery,3.0,6826.08,125.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20877,PAT-10743,36.0,Female,2023-09-03,2023-09-06,Asthma,Elective,Pulmonology,3.0,4271.33,117.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20291,PAT-10490,63.0,Female,2023-09-04,2023-09-06,Hypertension,Emergency,Cardiology,2.0,4646.78,,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20451,PAT-10475,74.0,Male,2023-09-05,2023-09-19,Coronary Artery Disease,Emergency,Emergency Medicine,14.0,55463.87,132.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20785,PAT-10907,29.0,Female,2023-09-06,2023-09-07,Appendicitis,Elective,General Surgery,1.0,2499.55,103.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20809,PAT-10527,79.0,Female,2023-09-06,2023-09-10,Coronary Artery Disease,Elective,Cardiology,4.0,11134.01,154.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21016,PAT-10322,35.0,Female,2023-09-06,2023-09-07,Migraine,Elective,Neurology,1.0,1100.85,103.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20351,PAT-10336,64.0,Female,2023-09-07,2023-09-09,Hypertension,Elective,,2.0,3593.51,150.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20355,PAT-10564,74.0,Female,2023-09-07,2023-09-13,Coronary Artery Disease,Elective,Cardiology,6.0,14385.59,148.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20539,PAT-10242,75.0,Female,2023-09-07,2023-09-10,Coronary Artery Disease,Emergency,Emergency Medicine,3.0,8527.0,157.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21046,PAT-10632,69.0,Female,2023-09-07,2023-09-15,Coronary Artery Disease,Urgent,Cardiology,8.0,23520.61,146.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20441,PAT-10180,71.0,,2023-09-09,2023-09-11,Osteoarthritis,Emergency,Orthopedics,2.0,6115.41,147.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20447,PAT-10398,42.0,Male,2023-09-09,2023-09-10,Migraine,Elective,Neurology,1.0,1311.68,118.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20698,PAT-10766,53.0,Male,2023-09-10,2023-09-18,Osteoarthritis,Emergency,Orthopedics,8.0,23283.91,152.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21185,PAT-10204,69.0,Male,2023-09-13,2023-09-16,Osteoarthritis,Emergency,Orthopedics,3.0,9214.38,139.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20112,PAT-10164,59.0,Male,2023-09-15,2023-09-18,,Emergency,Orthopedics,3.0,10486.88,140.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20365,PAT-10298,73.0,Female,2023-09-16,2023-09-18,Hypertension,Urgent,Cardiology,2.0,4295.35,132.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20134,PAT-10106,50.0,Female,2023-09-17,2023-09-19,Diabetes,Urgent,Endocrinology,2.0,2724.23,115.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20533,PAT-10726,68.0,MALE ,2023-09-17,2023-09-21,Pneumonia,Elective,Pulmonology,4.0,7302.11,147.0,,,SYNTHETIC_DEMO
+ADM-20893,PAT-10936,57.0,Male,2023-09-17,2023-09-20,Hypertension,Urgent,Cardiology,3.0,5077.29,140.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20268,PAT-10796,65.0,Male,2023-09-18,2023-09-22,Hypertension,Elective,Cardiology,4.0,5371.79,158.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20353,PAT-10461,68.0,Female,2023-09-18,2023-09-24,Coronary Artery Disease,Urgent,Cardiology,6.0,14464.1,144.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20040,PAT-10480,80.0,Male,2023-09-19,2023-10-02,Pneumonia,Emergency,Pulmonology,13.0,37951.25,153.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-21159,PAT-10697,22.0,Female,2023-09-20,2023-09-29,Hypertension,Urgent,Cardiology,9.0,13793.6,141.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20277,PAT-10024,36.0,Female,2023-09-21,2023-09-27,Asthma,Urgent,Pulmonology,6.0,7833.94,108.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20358,PAT-10681,74.0,Male,24/09/2023,2023-09-29,Diabetes,Urgent,Endocrinology,5.0,6334.83,148.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21173,PAT-10062,85.0,Male,2023-09-24,2023-10-02,Diabetes,Urgent,Endocrinology,8.0,11288.01,136.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20364,PAT-10855,71.0,Male,2023-09-25,2023-09-30,Diabetes,Urgent,Endocrinology,5.0,6302.06,144.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20092,PAT-10045,39.0,Female,2023-09-26,2023-10-01,Hypertension,Emergency,Cardiology,5.0,12416.25,143.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20142,PAT-10111,33.0,Male,2023-09-26,2023-09-30,Pneumonia,Urgent,Pulmonology,4.0,8408.16,138.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20612,PAT-10239,51.0,Male,2023-09-26,2023-09-30,Diabetes,Emergency,Endocrinology,4.0,7265.21,163.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20900,PAT-10401,78.0,Male,2023-09-26,2023-09-30,Osteoarthritis,Emergency,Emergency Medicine,4.0,10970.91,,No,MediPrime,SYNTHETIC_DEMO
+ADM-20445,PAT-10629,4.0,Female,2023-09-27,2023-10-03,Anemia,Emergency,Internal Medicine,6.0,11317.78,85.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20733,PAT-10820,70.0,Male,2023-09-28,2023-10-05,Coronary Artery Disease,Emergency,Cardiology,7.0,28388.66,154.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20966,PAT-10796,49.0,Male,2023-09-28,2023-10-03,Hypertension,Urgent,Cardiology,5.0,8759.02,151.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20712,PAT-10492,49.0,Female,2023-10-03,2023-10-09,Kidney Disease,Elective,Nephrology,6.0,12638.35,128.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20644,PAT-10722,19.0,Male,2023-10-04,2023-10-06,Appendicitis,Emergency,Emergency Medicine,2.0,5942.26,112.0,No,,SYNTHETIC_DEMO
+ADM-20699,PAT-10727,73.0,Male,2023-10-06,2023-10-08,Osteoarthritis,Urgent,Orthopedics,2.0,4070.41,152.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20411,PAT-10198,45.0,Female,2023-10-09,2023-10-20,Pneumonia,Emergency,Pulmonology,11.0,29610.76,111.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21067,PAT-10522,138.0,Male,2023-10-09,2023-10-11,Diabetes,Emergency,Endocrinology,2.0,4876.78,140.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20601,PAT-10476,12.0,Male,2023-10-10,2023-10-12,migraine,Emergency,Neurology,2.0,4232.21,99.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20217,PAT-10545,54.0,Male,2023-10-11,2023-10-15,Asthma,Emergency,Emergency Medicine,4.0,7508.04,145.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20128,PAT-10804,73.0,Female,2023-10-12,,,,Cardiology,,,154.0,No,,SYNTHETIC_DEMO
+ADM-20356,PAT-10574,49.0,Female,2023-10-12,2023-10-16,Asthma,Urgent,Pulmonology,4.0,6042.23,121.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20811,PAT-10141,51.0,Female,2023-10-12,2023-10-15,Osteoarthritis,Urgent,Orthopedics,3.0,6194.32,132.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21037,PAT-10723,47.0,Male,2023-10-15,2023-10-18,kidney disease,Emergency,Nephrology,3.0,9882.95,134.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20263,PAT-10943,42.0,Male,2023-10-17,2023-10-19,Appendicitis,Urgent,General Surgery,2.0,5332.19,107.0,No,,SYNTHETIC_DEMO
+ADM-20030,PAT-10367,56.0,Female,2023-10-18,,Kidney Disease,Emergency,Nephrology,,29072.99,,No,CareShield,SYNTHETIC_DEMO
+ADM-20045,PAT-10021,53.0,Female,2023-10-19,2023-10-20,Appendicitis,Urgent,General Surgery,1.0,2709.61,134.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20123,PAT-10180,56.0,Female,2023-10-20,2023-10-24,Hypertension,Elective,Cardiology,4.0,5212.57,145.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20272,PAT-10817,73.0,Female,2023-10-23,2023-11-03,Pneumonia,Emergency,Pulmonology,11.0,23195.09,,No,MediPrime,SYNTHETIC_DEMO
+ADM-20469,PAT-10775,70.0,Male,2023-10-23,2023-10-29,Osteoarthritis,Emergency,Emergency Medicine,6.0,17114.79,128.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20846,PAT-10867,53.0,Female,2023-10-24,2023-10-27,Diabetes,Emergency,Endocrinology,3.0,5127.73,134.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20034,PAT-10081,65.0,Female,2023-10-25,2023-10-28,Diabetes,Elective,Endocrinology,3.0,4401.93,135.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20166,PAT-10019,61.0,Female,2023-10-26,2023-10-31,Kidney Disease,Emergency,Nephrology,5.0,14546.42,141.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20070,PAT-10472,25.0,Male,2023-10-27,2023-10-28,Anemia,Emergency,Internal Medicine,1.0,1899.22,92.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20193,PAT-10021,76.0,Female,2023-10-28,2023-11-04,Kidney Disease,Elective,Nephrology,7.0,15266.94,141.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20222,PAT-10460,59.0,Female,2023-10-29,2023-10-31,Diabetes,Elective,Endocrinology,2.0,2714.18,136.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20243,PAT-10506,72.0,Female,2023-10-29,2023-11-05,Kidney Disease,Emergency,Emergency Medicine,7.0,19772.87,140.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20456,PAT-10474,68.0,Male,2023-10-29,2023-11-13,Diabetes,Emergency,Endocrinology,15.0,33546.65,148.0,No,,SYNTHETIC_DEMO
+ADM-21131,PAT-10651,18.0,Male,2023-10-29,2023-10-31,Migraine,Emergency,Neurology,2.0,3271.84,93.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20179,PAT-10811,44.0,MALE ,2023-10-30,2023-10-31,Migraine,Elective,Neurology,1.0,1059.93,118.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20323,PAT-10122,32.0,Female,2023-10-30,2023-10-31,Kidney Disease,Emergency,Nephrology,1.0,3545.46,143.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20922,PAT-10429,51.0,Male,2023-10-30,2023-11-03,Pneumonia,Urgent,,4.0,7022.19,133.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20550,PAT-10201,50.0,Female,2023-10-31,2023-11-03,Diabetes,Elective,Endocrinology,3.0,3407.82,159.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20740,PAT-10646,58.0,Female,2023-10-31,2023-11-02,Kidney Disease,Emergency,Nephrology,2.0,5784.41,128.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20334,PAT-10718,43.0,Male,2023-11-01,2023-11-09,Pneumonia,Elective,Pulmonology,8.0,15569.11,140.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20896,PAT-10630,35.0,Female,2023-11-01,2023-11-05,Asthma,Emergency,Pulmonology,4.0,4632.18,113.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20260,PAT-10945,62.0,Male,2023-11-02,2023-11-06,Hypertension,Elective,Cardiology,4.0,4553.23,164.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20087,PAT-10096,59.0,Female,2023-11-03,2023-11-05,Osteoarthritis,Urgent,Orthopedics,2.0,3921.73,143.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20777,PAT-10797,52.0,Male,2023-11-04,2023-11-10,Pneumonia,Urgent,Pulmonology,6.0,,117.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20925,PAT-10191,35.0,Female,2023-11-05,2023-11-10,Diabetes,Emergency,Emergency Medicine,5.0,10818.19,134.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20508,PAT-10728,6.0,Male,2023-11-06,2023-11-09,Appendicitis,Emergency,General Surgery,3.0,10976.84,111.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20653,PAT-10275,34.0,Female,2023-11-06,2023-11-10,Pneumonia,Elective,Pulmonology,4.0,7908.31,117.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20144,PAT-10834,57.0,FEMALE,2023-11-10,2023-11-17,Diabetes,Urgent,Endocrinology,7.0,8868.93,141.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20016,PAT-10580,60.0,Male,2023-11-11,2023-11-14, Diabetes ,Emergency,Endocrinology,3.0,4520.21,124.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20330,PAT-10203,38.0,Female,2023-11-11,2023-11-12,Migraine,Urgent,Neurology,1.0,1214.27,120.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21013,PAT-10175,49.0,Male,2023-11-11,2023-11-13,Migraine,,Neurology,2.0,2889.53,111.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20951,PAT-10297,68.0,Female,2023-11-12,2023-11-15,Diabetes,Emergency,Emergency Medicine,3.0,,129.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20302,PAT-10830,58.0,male,2023-11-13,2023-11-15,Diabetes,Elective,Endocrinology,2.0,3397.7,128.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20294,PAT-10102,95.0,Female,2023-11-14,2023-11-25,Pneumonia,Emergency,Pulmonology,11.0,20688.81,159.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20946,PAT-10594,45.0,Female,2023-11-14,2023-11-18,Anemia,Emergency,,4.0,6441.71,123.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20490,PAT-10819,56.0,Female,2023-11-15,,Diabetes,Emergency,Emergency Medicine,,13797.59,,No,CareShield,SYNTHETIC_DEMO
+ADM-20031,PAT-10941,49.0,Male,2023-11-17,2023-11-23,Pneumonia,Emergency,Pulmonology,6.0,14938.9,146.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20619,PAT-10737,69.0,Male,2023-11-17,2023-11-19,Hypertension,Elective,Cardiology,2.0,2985.54,154.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20267,PAT-10077,53.0,Male,2023-11-18,2023-11-25,Diabetes,Urgent,Endocrinology,7.0,13797.27,141.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20642,PAT-10756,54.0,Male,2023-11-18,2023-11-20,Migraine,Emergency,Neurology,2.0,3259.91,135.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20502,PAT-10607,79.0,Female,2023-11-19,2023-11-24,KIDNEY DISEASE,Emergency,Nephrology,5.0,17246.88,154.0,No,,SYNTHETIC_DEMO
+ADM-20708,PAT-10569,28.0,Male,2023-11-19,2023-11-21,Migraine,Emergency,Neurology,2.0,4193.73,117.0,No,,SYNTHETIC_DEMO
+ADM-20988,PAT-10183,44.0,Female,2023-11-19,2023-11-22,HYPERTENSION,Emergency,Cardiology,3.0,6625.98,161.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20074,PAT-10238,33.0,Female,2023-11-23,2023-11-27,Asthma,Elective,Pulmonology,4.0,5681.65,110.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20292,PAT-10177,68.0,Male,2023-11-23,2023-11-29,Pneumonia,Urgent,Pulmonology,6.0,11366.61,146.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20463,PAT-10635,57.0,Male,2023-11-23,2023-12-04,Osteoarthritis,Emergency,Orthopedics,11.0,32468.46,125.0,No,,SYNTHETIC_DEMO
+ADM-20745,PAT-10454,52.0,Male,2023-11-23,2023-11-30,Coronary Artery Disease,Emergency,Emergency Medicine,7.0,23578.68,154.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20937,PAT-10218,80.0,Male,2023-11-23,2023-11-25,Hypertension,Emergency,Cardiology,2.0,4678.34,173.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20710,PAT-10565,54.0,Female,2023-11-24,2023-11-26,Pneumonia,Elective,Pulmonology,2.0,,128.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20232,PAT-10744,20.0,Male,2023-11-25,2023-11-27,Anemia,Elective,Internal Medicine,2.0,,85.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20246,PAT-10149,53.0,Male,2023-11-27,2023-11-28,Migraine,Urgent,Neurology,1.0,876.32,120.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20682,PAT-10349,58.0,Female,2023-11-28,2023-12-02,Diabetes,Elective,Endocrinology,4.0,6099.84,156.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20957,PAT-10779,16.0,Female,2023-11-28,2023-12-06,Anemia,Emergency,Internal Medicine,8.0,10393.13,118.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20012,PAT-10956,42.0,Female,2023-11-29,2023-12-04,Hypertension,Emergency,Cardiology,5.0,12211.53,157.0,No,,SYNTHETIC_DEMO
+ADM-20522,PAT-10592,30.0,Male,2023-11-29,,Appendicitis,Urgent,General Surgery,,5814.04,122.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21030,PAT-10426,48.0,Female,2023-11-29,2023-12-05,,Emergency,Cardiology,6.0,15737.54,124.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21055,PAT-10690,47.0,Female,2023-11-29,2023-12-03,Pneumonia,Urgent,Pulmonology,4.0,6306.88,,No,WellGuard,SYNTHETIC_DEMO
+ADM-20416,PAT-10852,46.0,Male,2023-12-01,2023-12-04,Asthma,Emergency,Emergency Medicine,3.0,5001.84,112.0,Yes,,SYNTHETIC_DEMO
+ADM-21096,PAT-10107,50.0,Male,2023-12-01,2023-12-03,Asthma,Elective,Pulmonology,2.0,2506.69,110.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20072,PAT-10075,72.0,Male,2023-12-02,2023-12-05,Coronary Artery Disease,Elective,Cardiology,3.0,8491.52,155.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20643,PAT-10672,60.0,Female,2023-12-02,2023-12-03,Hypertension,Urgent,Cardiology,1.0,1165.44,171.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20927,PAT-10035,51.0,Male,2023-12-02,2023-12-04,Hypertension,Elective,Cardiology,2.0,2942.23,153.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20471,PAT-10287,43.0,Male,2023-12-03,2023-12-07,Asthma,Emergency,,4.0,7488.65,116.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20689,PAT-10881,48.0,Male,2023-12-03,2023-12-04,Hypertension,Elective,,1.0,1446.19,126.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20106,PAT-10260,50.0,Female,2023-12-05,2023-12-11,Pneumonia,Emergency,Pulmonology,6.0,15939.1,137.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20181,PAT-10247,41.0,Female,2023-12-05,2023-12-08,Migraine,Emergency,Neurology,3.0,4591.62,110.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-21130,PAT-10248,83.0,Male,2023-12-06,2023-12-17,Pneumonia,Urgent,Pulmonology,11.0,,130.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20383,PAT-10337,44.0,Male,2023-12-07,2023-12-08,Anemia,Emergency,Internal Medicine,1.0,2142.5,120.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20531,PAT-10735,53.0,Male,2023-12-07,2023-12-14,Pneumonia,Urgent,Pulmonology,7.0,11921.96,134.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20560,PAT-10551,34.0,Male,2023-12-08,2023-12-11,Asthma,Urgent,Pulmonology,3.0,4783.52,121.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21022,PAT-10825,28.0,Female,2023-12-08,2023-12-10,Diabetes,Urgent,Endocrinology,2.0,3392.12,128.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20797,PAT-10544,52.0,Other,09/12/2023,2023-12-15,Hypertension,Elective,Cardiology,6.0,8708.57,153.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20891,PAT-10536,59.0,Male,2023-12-09,2023-12-11,Hypertension,Elective,Cardiology,2.0,2770.2,142.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20443,PAT-10182,49.0,Female,2023-12-11,2023-12-14,Osteoarthritis,Urgent,Orthopedics,3.0,7952.86,111.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20373,PAT-10143,73.0,Female,2023-12-12,2023-12-18,Osteoarthritis,Emergency,Orthopedics,6.0,19111.07,136.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20898,PAT-10816,55.0,Female,2023-12-12,2023-12-16,Pneumonia,Elective,Pulmonology,4.0,6224.75,148.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20131,PAT-10064,80.0,Female,2023-12-13,2023-12-15,Hypertension,Urgent,Cardiology,2.0,3712.23,156.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20195,PAT-10354,78.0,Female,2023-12-13,2023-12-16,Hypertension,Urgent,Cardiology,3.0,5473.82,171.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20385,PAT-10014,58.0,Female,2023-12-13,2023-12-16,Pneumonia,Emergency,Pulmonology,3.0,6629.44,115.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20770,PAT-10116,65.0,Female,2023-12-13,2023-12-16,Coronary Artery Disease,Emergency,Emergency Medicine,3.0,8852.92,154.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20049,PAT-10048,43.0,Male,2023-12-15,2023-12-20,Asthma,Emergency,Pulmonology,5.0,9059.35,138.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20543,PAT-10838,34.0,Other,2023-12-16,2023-12-31,Diabetes,Urgent,Endocrinology,15.0,21791.17,132.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20006,PAT-10057,69.0,Male,2023-12-19,2023-12-26,Kidney Disease,Emergency,Nephrology,7.0,22800.71,148.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21128,PAT-10751,69.0,Male,2023-12-19,2023-12-22,Osteoarthritis,Urgent,Orthopedics,3.0,7317.17,122.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20015,PAT-10365,60.0,Female,2023-12-21,2023-12-26,Diabetes,Urgent,Endocrinology,5.0,9099.21,165.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20187,PAT-10556,44.0,Male,2023-12-21,2023-12-22,Asthma,Emergency,Pulmonology,1.0,2006.26,97.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20368,PAT-10585,59.0,Female,2023-12-21,2023-12-22,Asthma,Emergency,Pulmonology,1.0,1734.7,148.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20315,PAT-10376,63.0,Male,2023-12-22,2023-12-28,Kidney Disease,Emergency,Nephrology,6.0,18792.84,137.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20557,PAT-10310,15.0,Male,2023-12-22,2023-12-25,Anemia,Urgent,Internal Medicine,3.0,4251.11,97.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20798,PAT-10636,9.0,Male,2023-12-22,2023-12-25,Appendicitis,Emergency,Emergency Medicine,3.0,9131.19,121.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20983,PAT-10913,52.0,Female,2023-12-22,2023-12-27,Diabetes,Urgent,Endocrinology,5.0,8396.63,129.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20033,PAT-10946,30.0,Male,2023-12-24,2023-12-30, Anemia ,Urgent,Internal Medicine,6.0,8423.18,116.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20428,PAT-10679,11.0,Male,2023-12-24,2023-12-28,Asthma,Emergency,Emergency Medicine,4.0,6643.89,,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20894,PAT-10654,48.0,Male,2023-12-25,2023-12-31,Pneumonia,Emergency,Pulmonology,6.0,16417.49,107.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20914,PAT-10271,81.0,Male,2023-12-25,2023-12-26,Kidney Disease,Emergency,Nephrology,1.0,3112.15,143.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20667,PAT-10799,46.0,Female,2023-12-26,2023-12-29,Diabetes,Urgent,Endocrinology,3.0,3555.14,137.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20720,PAT-10865,68.0,Male,2023-12-26,2024-01-01,Coronary Artery Disease,Urgent,Cardiology,6.0,16996.9,146.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20975,PAT-10241,87.0,Female,2023-12-26,2024-01-02,,Emergency,Pulmonology,7.0,14692.16,134.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20028,PAT-10866,25.0,Female,2023-12-29,2024-01-01,Appendicitis,Elective,General Surgery,3.0,7354.05,140.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20545,PAT-10189,63.0,Female,2023-12-29,2024-01-06,Diabetes,Emergency,Endocrinology,8.0,17601.48,145.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20813,PAT-10429,63.0,Male,2023-12-29,2024-01-03,Coronary Artery Disease,Emergency,Emergency Medicine,5.0,16852.59,158.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20570,PAT-10236,56.0,Female,2023-12-30,2023-12-31,Hypertension,Elective,Cardiology,1.0,1079.28,139.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20691,PAT-10938,69.0,Male,2023-12-30,2023-12-31,Hypertension,Emergency,Cardiology,1.0,1968.25,158.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20235,PAT-10746,26.0,Female,2023-12-31,2024-01-08,Pneumonia,Emergency,Pulmonology,8.0,16460.08,119.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20386,PAT-10847,24.0,Male,2023-12-31,2024-01-03,Appendicitis,Emergency,Emergency Medicine,3.0,11279.26,92.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20958,PAT-10562,18.0,Male,2023-12-31,2024-01-03,Asthma,Emergency,Pulmonology,3.0,4928.98,91.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20704,PAT-10042,38.0,Female,2024-01-02,2024-01-05,Asthma,Emergency,Pulmonology,3.0,,132.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20126,PAT-10457,63.0,Other,2024-01-04,2024-01-08,Coronary Artery Disease,Emergency,Emergency Medicine,4.0,14835.3,165.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20037,PAT-10644,14.0,Male,2024-01-06,2024-01-10,Asthma,Emergency,Emergency Medicine,4.0,5476.38,117.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20068,PAT-10528,63.0,Other,2024-01-06,2024-01-10,Asthma,Urgent,Pulmonology,4.0,,,No,CareShield,SYNTHETIC_DEMO
+ADM-20741,PAT-10389,64.0,Male,2024-01-06,2024-01-08,Asthma,Urgent,Pulmonology,2.0,2996.99,124.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20284,PAT-10379,72.0,Male,2024-01-08,2024-01-11,Coronary Artery Disease,Elective,Cardiology,3.0,7731.76,139.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20493,PAT-10238,62.0,Female,2024-01-08,2024-01-14,Pneumonia,Emergency,Pulmonology,6.0,13526.56,128.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20117,PAT-10427,35.0,Male,2024-01-09,2024-01-13,Pneumonia,Elective,Pulmonology,4.0,7322.12,134.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20326,PAT-10617,67.0,Female,2024-01-10,2024-01-16,Kidney Disease,Elective,Nephrology,6.0,16273.13,153.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20103,PAT-10792,58.0,Male,2024-01-11,2024-01-12,Hypertension,Elective,Cardiology,1.0,1487.72,171.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20133,PAT-10066,69.0,Female,2024-01-12,2024-01-19,Coronary Artery Disease,Elective,Cardiology,7.0,17113.28,142.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20472,PAT-10162,59.0,Female,2024-01-12,2024-01-16,Diabetes,Urgent,Endocrinology,4.0,5345.1,141.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20931,PAT-10642,73.0,Female,2024-01-12,2024-01-13,Hypertension,Urgent,Cardiology,1.0,1660.32,147.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20598,PAT-10557,65.0,Male,2024-01-13,2024-01-18,Coronary Artery Disease,Elective,Cardiology,5.0,9536.46,162.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20883,PAT-10502,60.0,Female,2024-01-13,2024-01-20,Pneumonia,Urgent,Pulmonology,7.0,15647.57,136.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20715,PAT-10517,63.0,Male,2024-01-14,2024-01-19,Migraine,Urgent,Neurology,5.0,6882.05,114.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20730,PAT-10895,31.0,Female,2024-01-14,2024-01-22,Appendicitis,Emergency,Emergency Medicine,8.0,29469.13,100.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21169,PAT-10724,18.0,Female,2024-01-14,2024-01-29,Pneumonia,Emergency,Emergency Medicine,15.0,33982.1,117.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20110,PAT-10341,69.0,Male,2024-01-15,2024-01-16,Diabetes,Elective,Endocrinology,1.0,1408.23,169.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20713,PAT-10728,45.0,Male,2024-01-16,2024-01-18,Migraine,Emergency,Neurology,2.0,3819.24,127.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20934,PAT-10065,76.0,Female,2024-01-16,2024-01-22,Coronary Artery Disease,,Cardiology,6.0,16608.04,135.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20086,PAT-10119,38.0,Male,2024-01-17,2024-01-18,Migraine,Urgent,Neurology,1.0,1082.58,122.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20479,PAT-10662,90.0,Female,2024-01-19,2024-01-20,Hypertension,Elective,Cardiology,1.0,1572.57,152.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20848,PAT-10509,57.0,Female,2024-01-21,2024-01-26,Hypertension,Urgent,Cardiology,5.0,7973.72,144.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20953,PAT-10822,64.0,Female,2024-01-22,2024-01-27,Osteoarthritis,Emergency,Orthopedics,5.0,12739.22,121.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20399,PAT-10166,79.0,Male,2024-01-23,2024-02-03,Coronary Artery Disease,Elective,Cardiology,11.0,26484.39,142.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20962,PAT-10755,55.0,Female,2024-01-23,2024-01-31,Pneumonia,Emergency,Pulmonology,8.0,20742.06,131.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20153,PAT-10404,13.0,Male,2024-01-24,2024-01-26,Asthma,Urgent,Pulmonology,2.0,2135.62,102.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20494,PAT-10155,56.0,Male,2024-01-24,2024-01-29,Pneumonia,Emergency,Pulmonology,5.0,11819.36,124.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20807,PAT-10153,36.0,Male,2024-01-24,2024-01-26,Diabetes,Emergency,Endocrinology,2.0,4413.31,116.0,,MediPrime,SYNTHETIC_DEMO
+ADM-20394,PAT-10109,62.0,Male,2024-01-25,2024-01-27,Hypertension,Urgent,Cardiology,2.0,3685.75,130.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20820,PAT-10121,86.0,Female,2024-01-25,2024-01-29,Osteoarthritis,Urgent,Orthopedics,4.0,8716.09,136.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20468,PAT-10807,64.0,Female,2024-01-27,2024-02-02,Diabetes,Emergency,Endocrinology,6.0,10476.23,143.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20831,PAT-10053,34.0,Female,2024-01-27,2024-01-30,Anemia,Elective,Internal Medicine,3.0,3693.67,94.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20367,PAT-10354,42.0,Female,2024-01-28,2024-02-02,Pneumonia,Elective,Pulmonology,5.0,8803.64,120.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20735,PAT-10950,62.0,Male,2024-01-28,2024-02-03,Coronary Artery Disease,Emergency,Emergency Medicine,6.0,19525.28,148.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20939,PAT-10079,49.0,,2024-01-28,2024-01-30,Pneumonia,Emergency,Emergency Medicine,2.0,5123.41,124.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21167,PAT-10512,41.0,Female,2024-01-28,2024-01-29,Migraine,Elective,Neurology,1.0,1023.95,120.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20906,PAT-10692,67.0,Female,2024-02-02,,Hypertension,Emergency,Cardiology,,5575.3,161.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20280,PAT-10615,59.0,Male,2024-02-03,2024-02-05,Hypertension,Emergency,Cardiology,2.0,4147.9,140.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20337,PAT-10459,56.0,Female,2024-02-03,2024-02-06,Diabetes,Urgent,Endocrinology,3.0,79900.0,140.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20684,PAT-10244,44.0,Female,2024-02-03,2024-02-05,Asthma,emergency,Pulmonology,2.0,3622.05,127.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20759,PAT-10753,75.0,Male,2024-02-03,2024-02-10,Coronary Artery Disease,Elective,Cardiology,7.0,16312.74,149.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21054,PAT-10463,84.0,Female,2024-02-03,2024-02-08,Osteoarthritis,Emergency,Orthopedics,5.0,13911.23,171.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20359,PAT-10384,38.0,Male,2024-02-04,2024-02-07,Appendicitis,Urgent,General Surgery,3.0,8330.32,129.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21073,PAT-10734,80.0,Male,2024-02-05,2024-02-06,Osteoarthritis,Elective,Orthopedics,1.0,1973.25,141.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21140,PAT-10078,76.0,Female,2024-02-05,2024-02-12,Asthma,Emergency,Pulmonology,7.0,13580.44,105.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20567,PAT-10383,64.0,Female,2024-02-06,2024-02-12,Coronary Artery Disease,Elective,Cardiology,6.0,14444.07,128.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20884,PAT-10853,72.0,Female,2024-02-06,2024-02-09,Hypertension,Urgent,Cardiology,3.0,4883.28,156.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20665,PAT-10217,76.0,Male,2024-02-08,2024-02-12,Hypertension,Emergency,Cardiology,4.0,7909.74,171.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20982,PAT-10468,73.0,Female,2024-02-08,2024-02-09,Asthma,Elective,Pulmonology,1.0,1195.32,131.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21080,PAT-10656,64.0,Male,2024-02-10,2024-02-14,Anemia,Urgent,Internal Medicine,4.0,5367.87,143.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20289,PAT-10655,45.0,Female,2024-02-15,2024-02-17,Pneumonia,Elective,Pulmonology,2.0,2895.41,142.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20617,PAT-10213,45.0,Male,2024-02-16,2024-02-22,Diabetes,Emergency,Emergency Medicine,6.0,9487.96,113.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21200,PAT-10462,59.0,Male,2024-02-16,2024-02-20,Asthma,Elective,Pulmonology,4.0,5694.41,135.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20444,PAT-10944,82.0,Male,2024-02-18,2024-02-23,Pneumonia,Emergency,Pulmonology,5.0,14086.39,131.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20104,PAT-10805,65.0,Male,2024-02-19,2024-02-20,Osteoarthritis,Elective,Orthopedics,1.0,2010.12,151.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20908,PAT-10674,152.0,Female,2024-02-19,2024-02-24,Asthma,Emergency,Pulmonology,5.0,9666.6,110.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21082,PAT-10356,45.0,Female,2024-02-19,2024-02-25,Osteoarthritis,Emergency,Orthopedics,6.0,17937.21,129.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20226,PAT-10330,32.0,Male,2024-02-21,2024-02-26,Pneumonia,Urgent,Pulmonology,5.0,8966.98,143.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-21044,PAT-10914,79.0,Other,2024-02-22,,Appendicitis,Urgent,General Surgery,,10672.58,126.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20615,PAT-10721,88.0,Female,2024-02-23,2024-02-27,Pneumonia,Elective,Pulmonology,4.0,5107.92,141.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20634,PAT-10323,39.0,Male,2024-02-23,2024-03-08,Pneumonia,Emergency,Pulmonology,14.0,28680.77,104.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20675,PAT-10909,66.0,Male,2024-02-23,2024-02-25,Hypertension,Emergency,Emergency Medicine,2.0,3232.64,128.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20719,PAT-10846,69.0,Female,2024-02-24,2024-02-29,Asthma,Emergency,Pulmonology,5.0,,142.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20582,PAT-10722,64.0,Male,2024-02-26,2024-03-03,Coronary Artery Disease,Emergency,Cardiology,6.0,22665.58,144.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20803,PAT-10027,75.0,Male,2024-02-26,2024-03-03,Hypertension,Emergency,Cardiology,6.0,10524.33,142.0,No,,SYNTHETIC_DEMO
+ADM-20821,PAT-10729,58.0,Male,2024-02-26,2024-03-01,Diabetes,Emergency,Endocrinology,4.0,9307.01,130.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20796,PAT-10255,75.0,Male,2024-02-28,2024-03-07,Pneumonia,Elective,Pulmonology,8.0,13858.28,143.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20279,PAT-10891,57.0,Male,2024-02-29,2024-03-05,Diabetes,Emergency,Endocrinology,5.0,6823.1,132.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20313,PAT-10610,55.0,Male,2024-02-29,2024-03-04,Anemia,Urgent,Internal Medicine,4.0,5359.65,138.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20792,PAT-10736,30.0,Female,2024-02-29,,Migraine,Urgent,Neurology,,2299.69,124.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21106,PAT-10940,7.0,Male,2024-03-01,2024-03-02,Asthma,Emergency,Pulmonology,1.0,1413.67,105.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21152,PAT-10937,30.0,Female,2024-03-01,2024-03-04,Osteoarthritis,Urgent,Orthopedics,3.0,6807.42,136.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21041,PAT-10041,78.0,Male,2024-03-05,2024-03-10,Hypertension,Elective,Cardiology,5.0,8446.17,173.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20245,PAT-10558,73.0,Female,2024-03-08,2024-03-12,Hypertension,Elective,Cardiology,4.0,6391.97,149.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20321,PAT-10147,66.0,Male,2024-03-10,2024-03-14,Osteoarthritis,Urgent,Orthopedics,4.0,9503.89,144.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20716,PAT-10740,59.0,Male,2024-03-10,2024-03-11,Diabetes,Urgent,Endocrinology,1.0,1761.51,134.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20172,PAT-10803,59.0,Female,2024-03-11,2024-03-13,Hypertension,Emergency,Cardiology,2.0,4087.99,142.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21031,PAT-10173,62.0,Male,2024-03-11,2024-03-13,Asthma,Urgent,Pulmonology,2.0,,132.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20095,PAT-10921,60.0,Male,2024-03-14,2024-03-18,Hypertension,Elective,Cardiology,4.0,5357.4,163.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20097,PAT-10465,58.0,Female,2024-03-14,2024-03-15,Migraine,Emergency,Emergency Medicine,1.0,1452.01,130.0,No,,SYNTHETIC_DEMO
+ADM-20410,PAT-10001,64.0,Female,2024-03-17,2024-03-22,Kidney Disease,Emergency,Emergency Medicine,5.0,13323.03,141.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20711,PAT-10537,27.0,Female,2024-03-17,2024-03-21,Asthma,Emergency,Pulmonology,4.0,,113.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20659,PAT-10900,24.0,Female,2024-03-19,2024-03-20,Asthma,Emergency,Pulmonology,1.0,1629.5,132.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20215,PAT-10656,63.0,Male,2024-03-21,2024-03-25,Pneumonia,Urgent,Pulmonology,4.0,7058.12,122.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20066,PAT-10954,52.0,Male,2024-03-23,,Kidney Disease,Urgent,Nephrology,,6284.32,,No,MediPrime,SYNTHETIC_DEMO
+ADM-20207,PAT-10704,71.0,Female,2024-03-23,2024-03-26,Hypertension,Emergency,Cardiology,3.0,7236.93,144.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20320,PAT-10056,52.0,Female,2024-03-23,2024-03-26,Coronary Artery Disease,Emergency,Cardiology,3.0,11957.02,152.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20923,PAT-10439,70.0,Female,2024-03-23,2024-03-28,Pneumonia,Emergency,Pulmonology,5.0,9489.43,124.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20130,PAT-10748,73.0,Male,2024-03-25,2024-03-30,Coronary Artery Disease,Urgent,Cardiology,5.0,13244.74,148.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20523,PAT-10888,51.0,Male,2024-03-26,2024-03-29,Asthma,Emergency,Pulmonology,3.0,5352.9,,No,MediPrime,SYNTHETIC_DEMO
+ADM-20376,PAT-10904,76.0,Female,2024-03-27,2024-04-07,Coronary Artery Disease,Emergency,Cardiology,11.0,33369.72,166.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20491,PAT-10534,49.0,Female,2024-03-27,2024-03-30,Hypertension,Urgent,Cardiology,3.0,5342.9,128.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20889,PAT-10908,38.0,Male,2024-03-27,2024-04-01,Anemia,Urgent,Internal Medicine,5.0,6329.98,107.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20271,PAT-10063,50.0,Female,2024-03-28,2024-03-29,Asthma,Urgent,Pulmonology,1.0,1630.8,122.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20486,PAT-10686,79.0,Male,2024-03-29,2024-04-01,Hypertension,Emergency,Emergency Medicine,3.0,6933.27,148.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20998,PAT-10840,7.0,Female,2024-03-29,2024-03-30,Migraine,Elective,Neurology,1.0,,103.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20157,PAT-10597,62.0,Female,2024-03-30,2024-04-02,Coronary Artery Disease,Urgent,Cardiology,3.0,8716.09,140.0,Yes,,SYNTHETIC_DEMO
+ADM-20564,PAT-10747,53.0,Male,2024-03-30,2024-04-02,Diabetes,Emergency,Endocrinology,3.0,5412.99,119.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20633,PAT-10851,64.0,Male,2024-03-30,2024-04-05,Osteoarthritis,Urgent,Orthopedics,6.0,16949.35,119.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21049,PAT-10909,67.0,Male,2024-03-30,2024-04-03,Pneumonia,Urgent,Pulmonology,4.0,7532.72,140.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20055,PAT-10822,60.0,Female,2024-04-01,2024-04-02,Anemia,Emergency,Internal Medicine,1.0,1849.31,124.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20483,PAT-10332,27.0,Male,2024-04-01,2024-04-02,Migraine,Urgent,Neurology,1.0,1235.3,121.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20488,PAT-10505,94.0,Female,2024-04-01,2024-04-07,Kidney Disease,Emergency,Nephrology,6.0,18331.99,155.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20758,PAT-10025,65.0,Female,2024-04-01,2024-04-04,Hypertension,URGENT,Cardiology,3.0,3956.95,135.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20639,PAT-10142,,Female,2024-04-03,2024-04-04,Asthma,Emergency,Pulmonology,1.0,1767.19,139.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21061,PAT-10606,48.0,Female,2024-04-03,2024-04-10,Coronary Artery Disease,Emergency,,7.0,28554.99,132.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20225,PAT-10283,53.0,Male,2024-04-06,2024-04-11,Osteoarthritis,Elective,Orthopedics,5.0,12086.12,138.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20527,PAT-10548,40.0,Male,2024-04-06,2024-04-10,Pneumonia,Urgent,Pulmonology,4.0,7690.43,122.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21033,PAT-10361,-5.0,Female,2024-04-06,2024-04-08,Kidney Disease,Urgent,Nephrology,2.0,4871.47,112.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20452,PAT-10029,78.0,Male,2024-04-07,2024-04-09,Diabetes,Emergency,Emergency Medicine,2.0,3223.94,157.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21017,PAT-10692,47.0,Female,2024-04-07,2024-04-08,Pneumonia,Emergency,Pulmonology,1.0,1891.59,125.0,Yes,,SYNTHETIC_DEMO
+ADM-20658,PAT-10339,66.0,Male,2024-04-08,2024-04-13,Anemia,Elective,Internal Medicine,5.0,5087.27,128.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21166,PAT-10232,70.0,Male,2024-04-08,2024-04-12,Osteoarthritis,Emergency,Orthopedics,4.0,7904.96,121.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20228,PAT-10137,66.0,Female,2024-04-09,2024-04-17,Osteoarthritis,Emergency,Emergency Medicine,8.0,24207.15,142.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20242,PAT-10520,76.0,Female,2024-04-10,2024-04-15,Hypertension,Elective,Cardiology,5.0,7598.22,131.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20269,PAT-10588,1.0,Male,2024-04-10,2024-04-11,Asthma,Emergency,Pulmonology,1.0,1358.01,104.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21021,PAT-10445,35.0,Male,2024-04-11,2024-04-15,Asthma,Elective,Pulmonology,4.0,112400.0,111.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20834,PAT-10213,33.0,Male,2024-04-12,2024-04-15,Migraine,Urgent,Neurology,3.0,4121.95,128.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20991,PAT-10252,62.0,Female,2024-04-12,2024-04-16,Diabetes,,Endocrinology,4.0,5189.3,138.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20102,PAT-10747,45.0,Male,2024-04-13,2024-04-15,Pneumonia,Urgent,Pulmonology,2.0,4710.39,127.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20108,PAT-10573,55.0,Female,2024-04-13,2024-04-20,Kidney Disease,Elective,Nephrology,7.0,14759.52,145.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20767,PAT-10136,,Male,2024-04-13,2024-04-15,Hypertension,Emergency,Cardiology,2.0,3274.12,160.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20244,PAT-10325,63.0,Female,2024-04-15,2024-04-18,Diabetes,Emergency,Endocrinology,3.0,4474.72,143.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20177,PAT-10089,58.0,Male,2024-04-16,2024-04-23,Kidney Disease,Emergency,Nephrology,7.0,17765.67,168.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20032,PAT-10684,64.0,Male,2024-04-17,2024-04-22,Pneumonia,Emergency,Pulmonology,5.0,14290.95,131.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20121,PAT-10935,53.0,Female,2024-04-17,2024-04-21,Pneumonia,Elective,Pulmonology,4.0,6384.44,,No,CareShield,SYNTHETIC_DEMO
+ADM-21085,PAT-10047,8.0,MALE ,2024-04-17,2024-04-26,Appendicitis,Emergency,Emergency Medicine,9.0,26623.39,104.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20616,PAT-10205,60.0,Male,2024-04-19,2024-04-20,Pneumonia,Emergency,Pulmonology,1.0,2356.06,154.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20795,PAT-10007,46.0,Female,2024-04-20,2024-04-24,Diabetes,Urgent ,Endocrinology,4.0,5567.72,148.0,No,,SYNTHETIC_DEMO
+ADM-20427,PAT-10896,51.0,Female,2024-04-21,2024-04-25,Diabetes,Elective,Endocrinology,4.0,6879.27,128.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20201,PAT-10065,70.0,Female,2024-04-23,2024-04-27,Diabetes,Emergency,Emergency Medicine,4.0,9410.17,147.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20209,PAT-10531,66.0,Female,2024-04-23,2024-04-26,Diabetes,Emergency,Endocrinology,3.0,,131.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20420,PAT-10393,51.0,Female,2024-04-24,2024-04-28,Kidney Disease,Elective,Nephrology,4.0,7984.7,155.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20729,PAT-10438,53.0,Female,2024-04-24,2024-05-01,Kidney Disease,Emergency,Nephrology,7.0,22322.69,125.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20165,PAT-10952,44.0,Male,2024-04-25,2024-04-28,Anemia,Emergency,Internal Medicine,3.0,5522.98,105.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20406,PAT-10068,47.0,Male,2024-04-26,2024-05-01,Hypertension,Urgent,Cardiology,5.0,8216.04,149.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21009,PAT-10531,67.0,Female,2024-04-28,2024-04-30,Appendicitis,Urgent,General Surgery,2.0,6414.27,122.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20293,PAT-10882,,Female,2024-04-29,2024-05-04,Hypertension,Emergency,Cardiology,5.0,12263.44,155.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20626,PAT-10714,40.0,Female,2024-04-29,2024-05-03,Anemia,Urgent,Internal Medicine,4.0,6221.95,110.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20147,PAT-10759,82.0,Male,2024-04-30,2024-05-12,Coronary Artery Disease,Urgent,Cardiology,12.0,88500.0,159.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20597,PAT-10359,67.0,Female,2024-04-30,2024-05-08,Hypertension,,Cardiology,8.0,14622.23,,No,WellGuard,SYNTHETIC_DEMO
+ADM-20832,PAT-10280,62.0,Female,2024-04-30,2024-05-04,Hypertension,Emergency,Cardiology,4.0,8677.56,151.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20921,PAT-10250,71.0,Male,2024-05-01,2024-05-13,Kidney Disease,Emergency,Nephrology,12.0,40862.51,,No,CareShield,SYNTHETIC_DEMO
+ADM-21052,PAT-10184,27.0,Male,2024-05-02,2024-05-05,Anemia,Emergency,Internal Medicine,3.0,3424.24,,No,WellGuard,SYNTHETIC_DEMO
+ADM-20850,PAT-10325,87.0,Female,2024-05-03,2024-05-09,Kidney Disease,Emergency,Nephrology,6.0,18438.49,146.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20019,PAT-10246,67.0,Female,2024-05-04,2024-05-05,Hypertension,Urgent,Cardiology,1.0,2003.63,150.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20174,PAT-10769,65.0,Male,2024-05-04,2024-05-05,Coronary Artery Disease,Emergency,Cardiology,1.0,3697.32,148.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20692,PAT-10723,46.0,Male,2024-05-06,2024-05-09,Migraine,Emergency,Neurology,3.0,4777.12,125.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20611,PAT-10008,51.0,Female,2024-05-09,,Diabetes,Emergency,Emergency Medicine,,6622.91,137.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20878,PAT-10005,63.0,Male,2024-05-09,2024-05-13,Kidney Disease,Urgent,Nephrology,4.0,9900.47,139.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20088,PAT-10659,16.0,F,2024-05-11,2024-05-12,Migraine,Elective,Neurology,1.0,1353.63,96.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20473,PAT-10895,65.0,Female,2024-05-11,2024-05-17,Hypertension,Elective,Cardiology,6.0,10741.98,145.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20063,PAT-10885,79.0,Male,2024-05-13,2024-05-15,Hypertension,Elective,Cardiology,2.0,3415.09,142.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20559,PAT-10197,38.0,Female,2024-05-13,2024-05-16,Hypertension,Emergency,Emergency Medicine,3.0,6353.76,149.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20950,PAT-10383,43.0,Female,2024-05-13,2024-05-18,Kidney Disease,Emergency,Nephrology,5.0,15419.63,151.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20789,PAT-10588,69.0,Male,2024-05-14,2024-05-18,Hypertension,Urgent,Cardiology,4.0,6441.32,163.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20506,PAT-10012,65.0,Female,2024-05-18,2024-05-24,Osteoarthritis,Urgent,Orthopedics,6.0,15129.04,120.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20604,PAT-10716,39.0,Male,2024-05-18,,Diabetes,Elective,Endocrinology,,,135.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20645,PAT-10831,,,2024-05-19,2024-05-25,Coronary Artery Disease,Urgent,Cardiology,6.0,15697.49,132.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20091,PAT-10157,95.0,Male,2024-05-22,2024-06-01,Pneumonia,Emergency,,10.0,27682.72,147.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20204,PAT-10032,58.0,Female,2024-05-22,2024-05-27,Diabetes,Emergency,Endocrinology,5.0,12006.73,134.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20257,PAT-10741,82.0,Male,2024-05-22,2024-05-26,Hypertension,Urgent,Cardiology,4.0,,150.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20050,PAT-10423,66.0,Male,2024-05-23,2024-05-28,Kidney Disease,Emergency,Nephrology,5.0,13624.1,153.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20794,PAT-10617,79.0,Female,2024-05-23,2024-05-29,Kidney Disease,Emergency,Nephrology,6.0,16986.57,165.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21183,PAT-10310,15.0,Male,2024-05-24,2024-05-25,Kidney Disease,Urgent,Nephrology,1.0,2495.23,139.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20312,PAT-10249,23.0,Male,2024-05-25,,Migraine,,Neurology,,2832.55,132.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20014,PAT-10103,54.0,Male,2024-05-26,2024-05-23,Hypertension,Elective,Cardiology,-3.0,2828.96,167.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20816,PAT-10396,50.0,Male,2024-05-28,2024-06-09,Diabetes,Emergency,Endocrinology,12.0,27711.97,140.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20913,PAT-10003,75.0,Female,2024-05-28,2024-05-30,Diabetes,Urgent,Endocrinology,2.0,2651.42,124.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21190,PAT-10464,49.0,Male,2024-05-29,2024-06-01,Appendicitis,Urgent,General Surgery,3.0,7848.68,113.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21165,PAT-10440,77.0,Female,2024-05-30,2024-06-02,Diabetes,Emergency,Endocrinology,3.0,4980.87,155.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20377,PAT-10770,68.0,Female,2024-05-31,2024-06-09,Osteoarthritis,Emergency,Orthopedics,9.0,20633.15,158.0,,CareShield,SYNTHETIC_DEMO
+ADM-20398,PAT-10342,37.0,Female,2024-05-31,2024-06-02,Migraine,Emergency,Neurology,2.0,3570.1,114.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20043,PAT-10138,61.0,Female,2024-06-03,2024-06-04,Hypertension,Urgent,Cardiology,1.0,1693.36,146.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20325,PAT-10278,80.0,Female,2024-06-03,2024-06-05,Kidney Disease,Elective,Nephrology,2.0,4752.27,154.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20553,PAT-10663,31.0,Male,2024-06-03,2024-06-06,Anemia,Emergency,Internal Medicine,3.0,5497.46,117.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21000,PAT-10533,43.0,Male,2024-06-04,2024-06-05,Migraine,Emergency,Neurology,1.0,1907.09,104.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20154,PAT-10652,41.0,Female,2024-06-07,2024-06-11,Pneumonia,urgent,Pulmonology,4.0,6794.42,125.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20534,PAT-10085,82.0,Male,2024-06-07,2024-06-12,Hypertension,Emergency,Emergency Medicine,5.0,12881.08,173.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20098,PAT-10301,46.0,Female,2024-06-08,2024-06-10,Migraine,Urgent,Neurology,2.0,2296.18,131.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20651,PAT-10930,52.0,Female,2024-06-09,2024-06-14,Anemia,Urgent,Internal Medicine,5.0,6382.71,114.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20625,PAT-10795,49.0,Male,2024-06-10,2024-06-13,Kidney Disease,Elective,Nephrology,3.0,6772.3,153.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20296,PAT-10711,71.0,Other,2024-06-11,2024-06-17,Coronary Artery Disease,Elective,Cardiology,6.0,17826.28,172.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20198,PAT-10052,24.0,Male,2024-06-13,2024-06-17,Appendicitis,Emergency,General Surgery,4.0,-450.0,112.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20548,PAT-10387,58.0,Female,2024-06-13,2024-06-15,Hypertension,Emergency,Cardiology,2.0,4607.23,159.0,,CareShield,SYNTHETIC_DEMO
+ADM-20328,PAT-10057,48.0,Male,2024-06-15,,Diabetes,Emergency,Endocrinology,,3804.71,144.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20363,PAT-10828,61.0,Male,2024-06-17,2024-06-24,Hypertension,Emergency,Emergency Medicine,7.0,12248.16,145.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20418,PAT-10518,47.0,,2024-06-17,2024-06-22,Diabetes,Emergency,Endocrinology,5.0,6656.32,112.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20477,PAT-10015,52.0,Male,2024-06-18,2024-06-22,Hypertension,Urgent,Cardiology,4.0,6669.43,157.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20822,PAT-10936,54.0,Male,2024-06-20,2024-06-27,Hypertension,Emergency,Emergency Medicine,7.0,15299.1,166.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20989,PAT-10668,54.0,Other,2024-06-20,2024-06-21,Migraine,Emergency,Neurology,1.0,1554.58,133.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20670,PAT-10563,78.0,Female,2024-06-21,2024-06-25,Diabetes,Emergency,,4.0,9120.48,140.0,,WellGuard,SYNTHETIC_DEMO
+ADM-20191,PAT-10712,31.0,Female,2024-06-22,2024-06-27,Kidney Disease,Elective,Nephrology,5.0,12525.56,128.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21158,PAT-10920,63.0,Female,2024-06-24,2024-06-25,Migraine,Emergency,Neurology,1.0,1283.6,127.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20301,PAT-10605,52.0,Female,2024-06-30,2024-07-01,Appendicitis,Elective,General Surgery,1.0,1928.32,109.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20218,PAT-10355,69.0,Male,2024-07-02,2024-07-03,Hypertension,Urgent,Cardiology,1.0,1485.88,148.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20536,PAT-10742,65.0,Male,2024-07-02,2024-07-03,Diabetes,Emergency,Endocrinology,1.0,2243.23,159.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20161,PAT-10652,47.0,Female,2024-07-03,2024-07-06,Migraine,Emergency,Emergency Medicine,3.0,3011.16,90.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20973,PAT-10804,94.0,Female,2024-07-04,2024-07-09,Pneumonia,Urgent,Pulmonology,5.0,9456.18,166.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20470,PAT-10939,73.0,Female,2024-07-05,2024-07-10,Coronary Artery Disease,Urgent,Cardiology,5.0,14228.58,139.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20162,PAT-10329,79.0,Female,2024-07-06,2024-07-23,Coronary Artery Disease,Emergency,Cardiology,17.0,49010.82,147.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20579,PAT-10857,65.0,Female,2024-07-06,2024-07-10,Coronary Artery Disease,Emergency,Emergency Medicine,4.0,12064.95,150.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20261,PAT-10561,68.0,Male,2024-07-07,2024-07-19,Diabetes,Emergency,Emergency Medicine,12.0,26736.88,141.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20298,PAT-10645,48.0,Female,2024-07-08,2024-07-11,Hypertension,Urgent,Cardiology,3.0,5162.16,144.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20474,PAT-10108,78.0,Male,2024-07-08,2024-07-13,Hypertension,Emergency,Cardiology,5.0,,170.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20520,PAT-10731,,Male,2024-07-08,2024-07-13,Coronary Artery Disease,Emergency,Cardiology,5.0,17519.61,166.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20417,PAT-10400,82.0,Male,2024-07-09,2024-07-17,Coronary Artery Disease,Urgent,Cardiology,8.0,23126.19,136.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20902,PAT-10394,40.0,Female,2024-07-09,2024-07-11,Migraine,Elective,Neurology,2.0,2360.05,127.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20164,PAT-10864,54.0,Female,2024-07-10,2024-07-13,Diabetes,Urgent,Endocrinology,3.0,5155.71,119.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20119,PAT-10381,48.0,Female,2024-07-11,2024-07-13,Pneumonia,Emergency,Pulmonology,2.0,3852.28,115.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20647,PAT-10551,40.0,Male,2024-07-12,2024-07-15,Diabetes,Elective,Endocrinology,3.0,,127.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20213,PAT-10803,30.0,Female,2024-07-13,2024-07-19,Pneumonia,Urgent,Pulmonology,6.0,13985.91,121.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20020,PAT-10272,48.0,Male,2024-07-15,2024-07-18,Kidney Disease,Emergency,Emergency Medicine,3.0,9817.89,145.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20509,PAT-10829,47.0,Female,2024-07-16,2024-07-22,Pneumonia,Elective,Pulmonology,6.0,12743.27,119.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20211,PAT-10190,64.0,Male,2024-07-17,2024-07-22,Osteoarthritis,Emergency,Orthopedics,5.0,13950.79,141.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21075,PAT-10176,14.0,Male,2024-07-19,2024-07-23,Coronary Artery Disease,Elective ,Cardiology,4.0,8756.01,112.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20466,PAT-10302,19.0,Male,2024-07-21,2024-07-24,Asthma,Elective,Pulmonology,3.0,3817.36,110.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20869,PAT-10244,43.0,Female,2024-07-22,2024-07-31,Kidney Disease,Emergency,Emergency Medicine,9.0,22742.02,119.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20933,PAT-10957,77.0,Female,2024-07-22,2024-07-25,Hypertension,Emergency,Emergency Medicine,3.0,6714.31,150.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20275,PAT-10057,50.0,Male,2024-07-23,2024-07-26,Kidney Disease,Emergency,Emergency Medicine,3.0,10271.45,149.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21197,PAT-10035,52.0,Male,2024-07-23,2024-08-06,Coronary Artery Disease,Emergency,Emergency Medicine,14.0,37698.14,146.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20580,PAT-10873,42.0,Female,2024-07-27,2024-08-03,Osteoarthritis,Urgent,Orthopedics,7.0,15795.39,137.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20434,PAT-10159,56.0,Female,2024-07-29,2024-08-02, Coronary Artery Disease ,Elective,Cardiology,4.0,11386.1,138.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20588,PAT-10845,82.0,Male,2024-08-04,2024-08-14,Coronary Artery Disease,Emergency,Cardiology,10.0,34247.66,158.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20856,PAT-10700,58.0,Male,2024-08-04,2024-08-10,Hypertension,Emergency,Cardiology,6.0,11923.66,153.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20345,PAT-10362,79.0,,2024-08-05,2024-08-09,Hypertension,Emergency,Cardiology,4.0,9948.81,158.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20412,PAT-10872,46.0,Male,2024-08-05,2024-08-11,Hypertension,Urgent,Cardiology,6.0,9701.27,143.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21001,PAT-10680,38.0,Male,2024-08-05,2024-08-22,Kidney Disease,Emergency,Nephrology,17.0,54885.7,149.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20099,PAT-10640,43.0,Female,07/08/2024,2024-08-12,Asthma,Elective,Pulmonology,5.0,5743.36,125.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21093,PAT-10011,67.0,Male,2024-08-08,2024-08-13,,Elective,Internal Medicine,5.0,4231.86,109.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20122,PAT-10367,30.0,Female,2024-08-09,2024-08-12,Appendicitis,Emergency,General Surgery,3.0,9973.61,96.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21105,PAT-10513,72.0,Male,2024-08-10,2024-08-17,Hypertension,Urgent,Cardiology,7.0,14485.04,171.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21174,PAT-10617,49.0,Female,2024-08-10,2024-08-17,Asthma,Emergency,Emergency Medicine,7.0,14906.32,126.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20849,PAT-10649,33.0,Female,2024-08-11,2024-08-17,Diabetes,Urgent,Endocrinology,6.0,11514.64,135.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20912,PAT-10623,63.0,Other,2024-08-11,2024-08-18,Kidney Disease,Elective,Nephrology,7.0,15898.62,136.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21063,PAT-10187,20.0,Male,2024-08-12,2024-08-16,Asthma,Elective,Pulmonology,4.0,5645.81,111.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20152,PAT-10332,77.0,Male,2024-08-14,2024-08-19,Pneumonia,Urgent,Pulmonology,5.0,11509.77,151.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20600,PAT-10186,73.0,Female,2024-08-17,,Diabetes,Elective,Endocrinology,,2678.49,,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20524,PAT-10369,1.0,Male,2024-08-19,,Appendicitis,Emergency,Emergency Medicine,,13271.97,109.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20156,PAT-10390,70.0,Female,2024-08-20,2024-08-31,Kidney Disease,,Nephrology,11.0,37472.31,142.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20276,PAT-10690,47.0,Female,2024-08-20,2024-08-24,Appendicitis,Urgent,General Surgery,4.0,10577.58,95.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20496,PAT-10928,73.0,female,2024-08-21,2024-08-22,Osteoarthritis,Urgent,Orthopedics,1.0,2132.38,129.0,No,,SYNTHETIC_DEMO
+ADM-21005,PAT-10767,40.0,Male,2024-08-23,2024-08-30,Coronary Artery Disease,Elective,Cardiology,7.0,18072.65,133.0,No,,SYNTHETIC_DEMO
+ADM-20457,PAT-10387,,Female,2024-08-24,2024-08-28,Kidney Disease,Emergency,Nephrology,4.0,14409.53,123.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21074,PAT-10836,33.0,Female,2024-08-24,,Hypertension,Urgent,Cardiology,,,139.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21178,PAT-10893,69.0,,2024-08-24,2024-08-28,Hypertension,Emergency,Cardiology,4.0,7906.07,167.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20018,PAT-10357,37.0,Female,2024-08-25,2024-08-26,Migraine,Emergency,Neurology,1.0,2109.08,122.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20458,PAT-10539,68.0,Male,2024-08-25,2024-09-22,Coronary Artery Disease,Emergency,Cardiology,28.0,88415.47,134.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20942,PAT-10727,70.0,Male,2024-08-25,2024-08-26,Hypertension,Emergency,Emergency Medicine,1.0,2138.61,161.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20945,PAT-10434,,Female,2024-08-26,2024-08-27,Migraine,Urgent,Neurology,1.0,1325.95,111.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20220,PAT-10529,16.0,Female,2024-08-28,2024-09-04,Anemia,Emergency,Internal Medicine,7.0,13362.26,124.0,No,,SYNTHETIC_DEMO
+ADM-20525,PAT-10512,49.0,Female,2024-08-28,2024-08-31,Diabetes,Emergency,Endocrinology,3.0,6587.49,115.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20805,PAT-10776,30.0,Female,2024-08-28,2024-08-30,Migraine,Elective,Neurology,2.0,1883.45,114.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20219,PAT-10037,29.0,Male,2024-08-29,2024-09-03,Asthma,Urgent,Pulmonology,5.0,6643.55,129.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20701,PAT-10441,67.0,Female,2024-08-30,2024-09-03,Diabetes,Elective,Endocrinology,4.0,5165.63,137.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20115,PAT-10430,51.0,Female,2024-08-31,2024-09-04,Appendicitis,Emergency,General Surgery,4.0,12269.76,125.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20622,PAT-10444,38.0,Male,2024-09-06,2024-09-09,Diabetes,Elective,Endocrinology,3.0,4388.41,125.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21091,PAT-10616,85.0,Female,2024-09-06,2024-09-13,Pneumonia,Elective,Pulmonology,7.0,13176.05,131.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20791,PAT-10034,67.0,Male,2024-09-07,2024-09-13,Hypertension,Emergency,Cardiology,6.0,13965.41,157.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20501,PAT-10264,55.0,Male,2024-09-09,2024-09-10,Hypertension,Emergency,Emergency Medicine,1.0,2336.51,164.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20542,PAT-10770,50.0,Female,2024-09-09,2024-09-11,Diabetes,Urgent,Endocrinology,2.0,3438.07,145.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20640,PAT-10804,58.0,Female,2024-09-11,2024-09-14,Kidney Disease,Urgent,Nephrology,3.0,7023.15,147.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20677,PAT-10633,68.0,Male,2024-09-12,2024-09-17,Osteoarthritis,Elective,Orthopedics,5.0,9289.4,136.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21112,PAT-10080,32.0,Female,2024-09-12,2024-09-20,Pneumonia,Emergency,Pulmonology,8.0,17435.5,110.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20168,PAT-10599,66.0,Other,2024-09-16,2024-09-21,Coronary Artery Disease,Emergency,Cardiology,5.0,15053.47,131.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20482,PAT-10624,31.0,Male,2024-09-17,2024-09-19,Appendicitis,Urgent,General Surgery,2.0,5619.31,106.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20306,PAT-10883,62.0,Female,2024-09-19,2024-09-20,Hypertension,Elective,Cardiology,1.0,1443.13,134.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20590,PAT-10207,54.0,Male,2024-09-19,2024-09-25,Anemia,Emergency,Internal Medicine,6.0,9575.72,101.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20688,PAT-10875,26.0,Female,2024-09-19,,Pneumonia,Emergency,Pulmonology,,12589.64,115.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20879,PAT-10115,76.0,Male,2024-09-20,2024-09-22,Diabetes,Emergency,Endocrinology,2.0,3141.96,144.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20059,PAT-10550,75.0,Male,2024-09-21,2024-09-23,Hypertension,Emergency,Cardiology,2.0,5254.33,160.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20852,PAT-10487,56.0,Male,2024-09-21,2024-09-23,Hypertension,Emergency,Cardiology,2.0,4995.97,145.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20999,PAT-10482,41.0,Male,2024-09-21,2024-09-24,Hypertension,emergency,Cardiology,3.0,6485.18,169.0,,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21006,PAT-10719,55.0,Female,2024-09-21,2024-09-27,Pneumonia,Emergency,,6.0,13098.39,114.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20662,PAT-10479,73.0,Female,2024-09-22,2024-09-23, Osteoarthritis ,Elective,Orthopedics,1.0,2178.51,141.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20453,PAT-10160,43.0,Female,2024-09-24,2024-09-25,Asthma,Emergency,Pulmonology,1.0,1479.02,116.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21078,PAT-10435,4.0,Male,2024-09-25,2024-09-29,Diabetes,Emergency,Emergency Medicine,4.0,6576.92,136.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20065,PAT-10849,63.0,Male,2024-09-26,2024-09-27,Migraine,Emergency,Neurology,1.0,1448.24,107.0,No,,SYNTHETIC_DEMO
+ADM-20210,PAT-10489,54.0,Female,2024-09-26,2024-09-29,,Emergency,Endocrinology,3.0,4567.23,117.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21053,PAT-10788,18.0,Male,2024-09-29,2024-10-07,Osteoarthritis,Emergency,Orthopedics,8.0,27571.88,112.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20375,PAT-10022,63.0,Male,2024-09-30,2024-10-06,Kidney Disease,Emergency,Nephrology,6.0,16620.84,142.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20910,PAT-10507,57.0,Male,2024-09-30,2024-10-04,Osteoarthritis,Elective,Orthopedics,4.0,7785.79,112.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21040,PAT-10843,63.0,Female,2024-09-30,2024-10-03,Asthma,Emergency,Pulmonology,3.0,4418.6,129.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21084,PAT-10638,33.0,Female,2024-10-02,2024-10-10,Diabetes,Emergency,Endocrinology,8.0,19482.16,139.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20184,PAT-10660,39.0,Male,2024-10-03,2024-10-07,Migraine,Urgent,Neurology,4.0,4656.77,122.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20757,PAT-10127,34.0,Male,2024-10-05,2024-10-08,Appendicitis,Emergency,General Surgery,3.0,11694.39,111.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20558,PAT-10874,49.0,Male,2024-10-08,2024-10-10,Anemia,Elective,Internal Medicine,2.0,2584.9,121.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20118,PAT-10091,61.0,Male,2024-10-09,2024-10-14,Diabetes,Elective,Endocrinology,5.0,8127.86,111.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20987,PAT-10314,87.0,Male,2024-10-09,2024-10-11,Asthma,Elective,Pulmonology,2.0,2364.5,154.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20429,PAT-10586,24.0,,2024-10-10,2024-10-13,Anemia,Elective,Internal Medicine,3.0,3932.06,89.0,,CareShield,SYNTHETIC_DEMO
+ADM-20995,PAT-10356,46.0,Female,2024-10-10,2024-10-11,Asthma,Elective,Pulmonology,1.0,,113.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20419,PAT-10518,87.0,Female,2024-10-11,2024-10-17,Osteoarthritis,Urgent,Orthopedics,6.0,13967.19,156.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20920,PAT-10431,20.0,Female,2024-10-11,2024-10-19,Asthma,Elective,Pulmonology,8.0,9806.65,104.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20231,PAT-10369,63.0,Male,2024-10-12,2024-10-16,Hypertension,Urgent,Cardiology,4.0,7558.55,159.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20208,PAT-10453,76.0,Female,2024-10-13,2024-10-16,Diabetes,Urgent,Endocrinology,3.0,5276.0,152.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20343,PAT-10952,69.0,Male,2024-10-14,2024-10-21,Kidney Disease,Urgent,Nephrology,7.0,20371.36,139.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20347,PAT-10119,40.0,Male,2024-10-14,2024-10-16,Diabetes,Urgent,Endocrinology,2.0,3549.55,125.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20459,PAT-10862,55.0,Female,2024-10-14,2024-10-19,Osteoarthritis,Urgent,Orthopedics,5.0,14759.67,123.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20282,PAT-10113,29.0,Male,2024-10-16,2024-10-20,Diabetes,Emergency,Endocrinology,4.0,8349.09,111.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20774,PAT-10664,46.0,Male,2024-10-16,2024-10-21,Diabetes,Elective,Endocrinology,5.0,5572.24,121.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20944,PAT-10299,52.0,Female,2024-10-19,2024-10-20,Diabetes,Emergency,Endocrinology,1.0,1849.33,122.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20830,PAT-10424,39.0,Male,2024-10-20,2024-10-24,Diabetes,Emergency,Endocrinology,4.0,8147.7,129.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20657,PAT-10579,65.0,Female,2024-10-21,2024-10-22,Diabetes,Urgent,Endocrinology,1.0,1590.4,142.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20283,PAT-10169,60.0,Male,2024-10-22,2024-10-29,Coronary Artery Disease,Emergency,Cardiology,7.0,24594.38,148.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20129,PAT-10130,70.0,Female,2024-10-25,2024-10-26,Kidney Disease,Urgent,Nephrology,1.0,2498.46,147.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21019,PAT-10340,42.0,Female,2024-10-25,2024-10-29,Hypertension,Emergency,Cardiology,4.0,9801.32,146.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21047,PAT-10568,17.0,Male,2024-10-25,2024-10-29,Asthma,Emergency,Pulmonology,4.0,6090.66,107.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20938,PAT-10623,73.0,Other,2024-10-26,2024-10-27,Hypertension,Urgent,Cardiology,1.0,1213.14,154.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21137,PAT-10195,38.0,Male,2024-10-26,2024-10-30,Osteoarthritis,Urgent,Orthopedics,4.0,10304.6,125.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20702,PAT-10315,56.0,Male,2024-10-27,2024-10-29,Osteoarthritis,Urgent,Orthopedics,2.0,4818.57,134.0,No,,SYNTHETIC_DEMO
+ADM-20591,PAT-10479,56.0,Female,2024-10-28,2024-11-01,Anemia,Urgent,Internal Medicine,4.0,7055.85,111.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20690,PAT-10334,41.0,Female,2024-10-28,2024-10-30,Diabetes,Elective,Endocrinology,2.0,,119.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20744,PAT-10837,26.0,Female,2024-10-28,2024-11-01,Asthma,Urgent,Pulmonology,4.0,8209.32,104.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21071,PAT-10468,,Female,2024-10-29,2024-11-01,Appendicitis,Emergency,General Surgery,3.0,12257.45,120.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21156,PAT-10525,52.0,Male,2024-10-29,2024-10-30,Migraine,Emergency,Neurology,1.0,1764.74,122.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20696,PAT-10420,54.0,Female,2024-10-30,2024-11-01,Asthma,Emergency,Pulmonology,2.0,3226.76,111.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20274,PAT-10210,,Female,2024-10-31,2024-11-02,Asthma,Emergency,Emergency Medicine,2.0,3574.09,126.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20993,PAT-10648,23.0,,2024-10-31,2024-11-02,Pneumonia,Urgent,Pulmonology,2.0,3563.48,103.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20113,PAT-10717,,Female,2024-11-01,2024-11-03,,Emergency,Internal Medicine,2.0,3132.41,103.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20512,PAT-10183,56.0,Female,2024-11-01,2024-11-06,Coronary Artery Disease,Elective,Cardiology,5.0,11650.5,134.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21024,PAT-10466,69.0,Female,2024-11-04,2024-11-06,Diabetes,Emergency,Emergency Medicine,2.0,3791.97,148.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20370,PAT-10375,80.0,Male,2024-11-05,2024-11-07,Osteoarthritis,Elective,Orthopedics,2.0,3391.11,146.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20400,PAT-10076,51.0,Male,2024-11-05,2024-11-07,Diabetes,Elective,Endocrinology,2.0,2633.09,132.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20435,PAT-10958,78.0,,2024-11-05,2024-11-11,Diabetes,Emergency,Emergency Medicine,6.0,9853.46,147.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20948,PAT-10697,21.0,Female,2024-11-06,2024-11-09,Appendicitis,Emergency,Emergency Medicine,3.0,13620.94,115.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21168,PAT-10800,83.0,Female,2024-11-06,2024-11-07,Hypertension,Emergency,Cardiology,1.0,2436.05,137.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20148,PAT-10350,40.0,Male,2024-11-07,2024-11-10,Anemia,Urgent,Internal Medicine,3.0,4494.02,112.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20395,PAT-10285,,Female,2024-11-09,2024-11-15,Pneumonia,Emergency,Pulmonology,6.0,17062.7,95.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21008,PAT-10713,75.0,Female,2024-11-10,2024-11-13,Asthma,Emergency,Emergency Medicine,3.0,4650.66,133.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20943,PAT-10132,72.0,Female,2024-11-11,2024-11-18,Pneumonia,Urgent,Pulmonology,7.0,11586.56,160.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20541,PAT-10782,73.0,Female,2024-11-12,2024-11-17,Hypertension,Elective,Cardiology,5.0,7729.99,153.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20001,PAT-10510,66.0,Male,2024-11-13,2024-11-16,Hypertension,Urgent,Cardiology,3.0,,146.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20517,PAT-10288,41.0,Male,2024-11-13,2024-11-17,Pneumonia,Emergency,Pulmonology,4.0,7985.82,114.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20521,PAT-10533,43.0,Male,2024-11-13,2024-11-16,Diabetes,Urgent,Endocrinology,3.0,2853.28,137.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21045,PAT-10325,43.0,Female,2024-11-13,2024-11-18,Hypertension,Emergency,Cardiology,5.0,9049.04,161.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20727,PAT-10346,85.0,Female,2024-11-14,2024-11-23,Pneumonia,Emergency,Emergency Medicine,9.0,18581.07,157.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20332,PAT-10212,1.0,Female,2024-11-16,2024-11-18,Appendicitis,Elective,General Surgery,2.0,4438.57,95.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20572,PAT-10168,48.0,Female,2024-11-16,2024-11-20,Hypertension,Emergency,Emergency Medicine,4.0,8539.03,153.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-21196,PAT-10670,49.0,Male,2024-11-16,2024-11-19,Anemia,Urgent,Internal Medicine,3.0,4282.89,130.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20371,PAT-10253,33.0,Male,2024-11-17,2024-11-22,Anemia,Emergency,Internal Medicine,5.0,9670.12,106.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21015,PAT-10752,75.0,Male,2024-11-18,2024-11-20,Diabetes,Emergency,Endocrinology,2.0,3595.91,152.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21026,PAT-10633,23.0,Male,2024-11-18,2024-11-22,Asthma,Urgent,Pulmonology,4.0,8018.33,105.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20426,PAT-10772,47.0,Female,2024-11-19,2024-11-28,Pneumonia,Elective,Pulmonology,9.0,14354.45,131.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20424,PAT-10890,,Female,2024-11-20,2024-11-21,Hypertension,Urgent,Cardiology,1.0,1978.17,149.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20124,PAT-10842,21.0,Female,2024-11-21,2024-11-22,Asthma,Emergency,Pulmonology,1.0,1709.57,118.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20258,PAT-10458,62.0,Male,2024-11-21,2024-11-24,Coronary Artery Disease,Elective,Cardiology,3.0,8935.19,152.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20335,PAT-10200,48.0,Male,2024-11-22,2024-11-24,Diabetes,Emergency,Endocrinology,2.0,4186.61,139.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20990,PAT-10879,72.0,Female,2024-11-22,2024-12-02,Pneumonia,Emergency,Pulmonology,10.0,23472.78,,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20339,PAT-10132,53.0,Female,2024-11-23,2024-11-25,Kidney Disease,Urgent,Nephrology,2.0,6582.94,152.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20504,PAT-10923,73.0,Female,2024-11-23,2024-11-29,Pneumonia,Urgent,Pulmonology,6.0,11952.11,136.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20706,PAT-10073,73.0,Female,2024-11-23,2024-11-25,Hypertension,Elective,Cardiology,2.0,3708.01,160.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20387,PAT-10151,46.0,Female,2024-11-24,2024-11-27,Anemia,URGENT,Internal Medicine,3.0,3568.75,115.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20871,PAT-10056,64.0,female,2024-11-24,2024-11-27,Anemia,Urgent,Internal Medicine,3.0,3343.23,124.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21110,PAT-10929,11.0,,2024-11-24,2024-11-27,Asthma,Urgent,Pulmonology,3.0,,87.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20996,PAT-10214,66.0,Female,25/11/2024,2024-12-02,Coronary Artery Disease,Emergency,Cardiology,7.0,,141.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20425,PAT-10664,55.0,Male,2024-11-26,2024-11-29,Migraine,Emergency,Neurology,3.0,5315.51,136.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20722,PAT-10771,40.0,Male,2024-11-26,2024-12-03,Kidney Disease,Urgent,Nephrology,7.0,21697.1,158.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20023,PAT-10809,53.0,Female,2024-11-27,2024-11-30,Osteoarthritis,Elective,Orthopedics,3.0,5923.3,108.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20026,PAT-10861,68.0,FEMALE,2024-11-29,2024-12-02,Pneumonia,Urgent,Pulmonology,3.0,6288.86,135.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20467,PAT-10878,71.0,Male,2024-11-29,2024-12-03,Pneumonia,Urgent,Pulmonology,4.0,6635.95,121.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20714,PAT-10752,59.0,Male,2024-11-30,2024-12-06,Coronary Artery Disease,Urgent,Cardiology,6.0,16539.96,139.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20904,PAT-10670,48.0,Male,2024-12-01,2024-12-06,Asthma,Emergency,Emergency Medicine,5.0,9211.8,117.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20636,PAT-10612,20.0,Female,2024-12-02,2024-12-04,Asthma,Elective,Pulmonology,2.0,3069.02,112.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21142,PAT-10907,51.0,Female,2024-12-02,2024-12-05,Hypertension,Elective,Cardiology,3.0,4344.25,149.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20171,PAT-10710,26.0,Male,2024-12-06,2024-12-07,Migraine,Elective,Neurology,1.0,940.02,131.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20826,PAT-10361,14.0,Female,2024-12-06,2024-12-07,Appendicitis,Urgent,General Surgery,1.0,,101.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20270,PAT-10767,67.0,Male,2024-12-08,2024-12-10,Pneumonia,Urgent,Pulmonology,2.0,3797.79,137.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20858,PAT-10415,69.0,Male,08/12/2024,2024-12-10,Coronary Artery Disease,Elective,Cardiology,2.0,,161.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20140,PAT-10049,61.0,Female,2024-12-10,2024-12-14,Asthma,Emergency,Emergency Medicine,4.0,7515.52,122.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20035,PAT-10275,84.0,Female,2024-12-11,2024-12-12,Hypertension,Elective,Cardiology,1.0,1314.59,159.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20408,PAT-10632,,Female,2024-12-12,2024-12-19,Osteoarthritis,Urgent,Orthopedics,7.0,15721.66,98.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20004,PAT-10913,52.0,Female,2024-12-13,2024-12-15,Appendicitis,Emergency,Emergency Medicine,2.0,6328.25,121.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20775,PAT-10549,27.0,Female,2024-12-13,2024-12-15,Migraine,Emergency,Neurology,2.0,,107.0,,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21023,PAT-10499,41.0,Male,2024-12-13,2024-12-30,Pneumonia,Urgent,Pulmonology,17.0,30832.68,119.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21127,PAT-10689,41.0,Female,2024-12-13,2024-12-14,Migraine,Emergency,Neurology,1.0,1732.5,134.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20498,PAT-10296,14.0,Female,2024-12-14,2024-12-16,Asthma,Urgent,Pulmonology,2.0,2648.23,108.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20661,PAT-10960,51.0,Female,2024-12-14,2024-12-11,Anemia,Elective,Internal Medicine,-3.0,2319.97,106.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20754,PAT-10565,44.0,female,2024-12-14,2024-12-18,Coronary Artery Disease,Urgent,Cardiology,4.0,10658.9,128.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20761,PAT-10289,33.0,Female,2024-12-15,2024-12-17,Pneumonia,Urgent,Pulmonology,2.0,4067.72,137.0,No,,SYNTHETIC_DEMO
+ADM-21014,PAT-10185,70.0,Female,2024-12-15,2024-12-16,Hypertension,Urgent,Cardiology,1.0,1639.16,151.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20646,PAT-10790,47.0,Female,2024-12-16,2024-12-18,Diabetes,Elective,Endocrinology,2.0,2999.57,151.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20565,PAT-10092,27.0,Female,2024-12-18,2024-12-21,Asthma,Elective,Pulmonology,3.0,3594.45,95.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20180,PAT-10928,48.0,Female,2024-12-19,2024-12-20,Hypertension,Urgent,Cardiology,1.0,1571.7,133.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20753,PAT-10150,89.0,Male,2024-12-21,,Coronary Artery Disease,Emergency,Emergency Medicine,,16642.8,147.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21069,PAT-10178,67.0,Other,2024-12-21,2024-12-24,Anemia,Elective,Internal Medicine,3.0,3495.98,118.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20167,PAT-10388,27.0,Female,2024-12-22,2024-12-28,Appendicitis,Emergency,General Surgery,6.0,18921.13,99.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20551,PAT-10267,68.0,Male,2024-12-22,2024-12-27,Coronary Artery Disease,Elective,Cardiology,5.0,10012.11,179.0,,CareShield,SYNTHETIC_DEMO
+ADM-20581,PAT-10279,75.0,Female,2024-12-22,2024-12-27,Hypertension,Emergency,Emergency Medicine,5.0,9403.41,137.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20833,PAT-10228,57.0,Female,2024-12-22,2024-12-24,Migraine,Urgent,Neurology,2.0,2555.42,112.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20248,PAT-10233,30.0,Female,2024-12-23,2024-12-26,Asthma,Emergency,Pulmonology,3.0,,103.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20349,PAT-10508,31.0,Female,2024-12-23,2024-12-26,Asthma,Emergency,Pulmonology,3.0,5327.96,103.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20075,PAT-10094,51.0,Male,2024-12-26,2025-01-05,Pneumonia,Emergency,Pulmonology,10.0,25495.17,125.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20265,PAT-10604,70.0,Female,2024-12-26,2025-01-01,Diabetes,Elective,Endocrinology,6.0,7970.97,139.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20955,PAT-10802,1.0,Male,2024-12-26,2025-01-02,Appendicitis,Urgent,General Surgery,7.0,19285.14,125.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20967,PAT-10112,20.0,Male,2024-12-26,2024-12-29,Coronary Artery Disease,Elective,Cardiology,3.0,5930.92,128.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21199,PAT-10749,30.0,Female,2024-12-26,2024-12-30,Asthma,,Pulmonology,4.0,4823.15,125.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20402,PAT-10382,69.0,Female,2024-12-27,2024-12-31,Diabetes,Emergency,Endocrinology,4.0,7874.62,157.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20892,PAT-10907,51.0,Female,2024-12-27,2024-12-29,Hypertension,Emergency,Cardiology,2.0,3899.48,151.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20223,PAT-10483,70.0,Female,2024-12-29,2025-01-01,Coronary Artery Disease,Elective,Cardiology,3.0,6680.29,167.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20738,PAT-10237,49.0,Male,2024-12-30,,Kidney Disease,Emergency,Emergency Medicine,,17245.47,133.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20749,PAT-10023,63.0,Female,2024-12-31,2025-01-04,Coronary Artery Disease,Elective,Cardiology,4.0,9549.53,,No,WellGuard,SYNTHETIC_DEMO
+ADM-20096,PAT-10033,66.0,male,2025-01-02,2025-01-06,Kidney Disease,Emergency,Nephrology,4.0,15232.19,134.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20318,PAT-10866,62.0,Female,2025-01-02,2025-01-07,Kidney Disease,Urgent,Nephrology,5.0,13314.19,125.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20694,PAT-10373,0.0,Male,2025-01-02,2025-01-05,Diabetes,Emergency,Endocrinology,3.0,5495.24,128.0,,MediPrime,SYNTHETIC_DEMO
+ADM-21036,PAT-10313,82.0,Male,2025-01-02,2025-01-08,Pneumonia,Emergency,Emergency Medicine,6.0,14561.9,132.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21138,PAT-10231,36.0,Male,2025-01-02,2025-01-05,Appendicitis,Emergency,Emergency Medicine,3.0,7924.96,125.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20949,PAT-10025,44.0,Female,2025-01-03,2025-01-07,Pneumonia,Urgent,Pulmonology,4.0,8645.45,107.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20959,PAT-10938,74.0,Male,2025-01-04,2025-01-07,Coronary Artery Disease,Emergency,Cardiology,3.0,12642.99,138.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20013,PAT-10449,59.0,Male,2025-01-06,2025-01-09,Pneumonia,Elective,Pulmonology,3.0,2597.17,158.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20594,PAT-10774,31.0,Female,2025-01-06,2025-01-09,Asthma,Urgent,Pulmonology,3.0,4264.39,107.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20584,PAT-10626,56.0,Male,2025-01-08,2025-01-10,Diabetes,Emergency,Emergency Medicine,2.0,4497.32,125.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20924,PAT-10015,90.0,,2025-01-08,2025-01-12,Hypertension,Emergency,Cardiology,4.0,8638.58,157.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20278,PAT-10956,76.0,Female,2025-01-10,,Pneumonia,Elective,Pulmonology,,2775.46,152.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21145,PAT-10365,21.0,Female,2025-01-10,2025-01-16,Asthma,Urgent,Pulmonology,6.0,8371.4,126.0,No,,SYNTHETIC_DEMO
+ADM-20212,PAT-10365,20.0,Female,2025-01-11,2025-01-15,Asthma,Emergency,Pulmonology,4.0,7800.56,108.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20776,PAT-10372,56.0,Male,2025-01-11,2025-01-15,Pneumonia,Urgent,Pulmonology,4.0,7753.4,119.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20978,PAT-10251,67.0,Female,2025-01-11,2025-01-18,Diabetes,Emergency,Endocrinology,7.0,11719.54,128.0,,WellGuard,SYNTHETIC_DEMO
+ADM-20233,PAT-10494,49.0,Male,2025-01-12,2025-01-14,Pneumonia,Elective,Pulmonology,2.0,3110.84,140.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20038,PAT-10442,56.0,Male,2025-01-17,2025-01-19,Asthma,Emergency,Pulmonology,2.0,5008.24,100.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20137,PAT-10263,54.0,Male,2025-01-17,2025-01-21,Diabetes,Emergency,Emergency Medicine,4.0,7494.87,140.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20497,PAT-10412,26.0,Female,2025-01-17,2025-01-18,Asthma,Elective,Pulmonology,1.0,1089.14,109.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20592,PAT-10416,56.0,Male,2025-01-17,2025-01-24,Coronary Artery Disease,Emergency,Emergency Medicine,7.0,29951.21,149.0,,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20801,PAT-10437,66.0,Male,2025-01-17,2025-01-21,Diabetes,Emergency,Emergency Medicine,4.0,8151.57,121.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20309,PAT-10784,72.0,Female,2025-01-18,2025-01-24,Coronary Artery Disease,Urgent,Cardiology,6.0,13819.44,156.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20875,PAT-10921,82.0,Male,2025-01-18,2025-01-21,Diabetes,Elective,Endocrinology,3.0,4013.7,140.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21133,PAT-10763,65.0,Male,2025-01-18,2025-01-23,Osteoarthritis,Elective,Orthopedics,5.0,10528.92,133.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20190,PAT-10905,73.0,Female,2025-01-20,2025-01-24,Diabetes,Elective,Endocrinology,4.0,6740.25,147.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20061,PAT-10017,71.0,Female,2025-01-21,2025-01-23,Coronary Artery Disease,Elective,Cardiology,2.0,4717.73,144.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20861,PAT-10282,62.0,Male,2025-01-21,2025-01-30,Anemia,Elective,Internal Medicine,9.0,9968.69,131.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21114,PAT-10110,62.0,Female,2025-01-21,2025-01-23,Hypertension,Urgent,Cardiology,2.0,3679.01,147.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20799,PAT-10595,55.0,Male,2025-01-23,2025-01-25,Diabetes,Elective,Endocrinology,2.0,2832.89,136.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20981,PAT-10808,67.0,Male,2025-01-24,2025-01-30,Pneumonia,Emergency,Emergency Medicine,6.0,9945.26,133.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20350,PAT-10815,64.0,Male,2025-01-27,2025-01-30,Diabetes,Elective,Endocrinology,3.0,4270.03,126.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-21192,PAT-10485,60.0,Male,2025-01-27,2025-02-04,Coronary Artery Disease,Emergency,Cardiology,8.0,30529.83,134.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20295,PAT-10608,34.0,Male,2025-01-28,2025-01-30,Migraine,Emergency,Neurology,2.0,3611.3,130.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20288,PAT-10294,42.0,MALE ,2025-01-31,,Anemia,Urgent,Internal Medicine,,,97.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20737,PAT-10488,75.0,Male,2025-01-31,2025-02-04,Coronary Artery Disease,Elective,Cardiology,4.0,11906.4,160.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20170,PAT-10131,35.0,Male,2025-02-01,2025-02-04,Asthma,Elective,Pulmonology,3.0,4083.35,141.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20273,PAT-10765,95.0,Female,2025-02-01,2025-02-04,Diabetes,Urgent,Endocrinology,3.0,4458.49,142.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-21066,PAT-10762,85.0,Male,2025-02-01,2025-02-05,Hypertension,Elective,Cardiology,4.0,,158.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20782,PAT-10318,68.0,Female,2025-02-02,2025-02-04,Hypertension,Urgent,Cardiology,2.0,2855.74,164.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20409,PAT-10665,20.0,Male,2025-02-08,2025-02-10,Anemia,Elective,Internal Medicine,2.0,2859.72,105.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20678,PAT-10161,45.0,Male,2025-02-08,2025-02-17,Pneumonia,Urgent,Pulmonology,9.0,15891.77,112.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20005,PAT-10148,39.0,Female,2025-02-10,2025-02-13,Appendicitis,Emergency,General Surgery,3.0,7402.34,116.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20224,PAT-10538,63.0,Male,2025-02-10,2025-02-13,Kidney Disease,Emergency,Nephrology,3.0,8007.03,141.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20393,PAT-10602,75.0,Female,2025-02-10,2025-02-12,Hypertension,Elective,Cardiology,2.0,2522.35,147.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20703,PAT-10344,76.0,Female,2025-02-13,2025-02-18,Pneumonia,Emergency,Pulmonology,5.0,12643.44,139.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20815,PAT-10806,57.0,Male,2025-02-14,2025-02-20,Pneumonia,Emergency,Pulmonology,6.0,11363.88,131.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21177,PAT-10573,52.0,Female,2025-02-14,2025-02-22,Kidney Disease,Elective,Nephrology,8.0,96200.0,127.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21010,PAT-10050,61.0,Male,2025-02-16,2025-02-20,Diabetes,Emergency,Endocrinology,4.0,7569.55,154.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20305,PAT-10618,40.0,Male,2025-02-17,2025-02-19,Hypertension,Urgent,Cardiology,2.0,3522.16,150.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21012,PAT-10090,67.0,Female,2025-02-18,2025-02-26,Hypertension,Emergency,Cardiology,8.0,15656.98,155.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21038,PAT-10208,43.0,Female,2025-02-18,2025-02-19,Diabetes,Emergency,Endocrinology,1.0,1443.8,112.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20635,PAT-10673,55.0,Other,2025-02-19,2025-02-20,Hypertension,Emergency,Cardiology,1.0,2415.88,167.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20084,PAT-10603,74.0,Female,2025-02-21,2025-02-28,Pneumonia,Urgent,Pulmonology,7.0,14382.89,124.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20360,PAT-10912,49.0,Female,2025-02-22,2025-02-27,Diabetes,Urgent,Endocrinology,5.0,10096.99,138.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20571,PAT-10942,85.0,Female,2025-02-24,2025-02-27,Anemia,Emergency,Internal Medicine,3.0,,124.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20984,PAT-10652,47.0,Female,2025-02-24,2025-02-27,Coronary Artery Disease,Emergency,Emergency Medicine,3.0,10295.54,138.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20985,PAT-10641,43.0,,2025-02-24,2025-03-03,Kidney Disease,Emergency,Nephrology,7.0,24079.45,142.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20352,PAT-10887,66.0,Male,2025-02-25,2025-03-01,Pneumonia,Elective,Pulmonology,4.0,5182.81,137.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20480,PAT-10846,85.0,Female,2025-02-25,2025-02-28,Coronary Artery Disease,Emergency,Emergency Medicine,3.0,,149.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-21141,PAT-10932,69.0,Male,2025-02-27,2025-03-06,Hypertension,Emergency,Cardiology,7.0,13880.57,150.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20221,PAT-10316,63.0,Male,2025-02-28,2025-03-02,Osteoarthritis,Urgent,Orthopedics,2.0,4474.52,131.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20890,PAT-10665,57.0,Male,2025-02-28,2025-03-07,Pneumonia,Urgent,,7.0,15756.19,131.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21170,PAT-10252,40.0,Female,2025-02-28,2025-03-05,Pneumonia,Emergency,Pulmonology,5.0,9316.32,126.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20778,PAT-10596,48.0,Male,2025-03-01,2025-03-03,Anemia,Emergency,Internal Medicine,2.0,2794.58,127.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20329,PAT-10303,70.0,Female,2025-03-03,2025-03-09,Osteoarthritis,Elective,Orthopedics,6.0,13901.14,144.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20747,PAT-10043,59.0,Female,invalid_date,2025-03-07,Hypertension,Emergency,Emergency Medicine,4.0,8123.9,149.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20338,PAT-10071,27.0,Male,2025-03-04,2025-03-05,Migraine,Emergency,Neurology,1.0,1209.5,117.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21179,PAT-10614,63.0,Other,2025-03-04,2025-03-14,Coronary Artery Disease,Elective,Cardiology,10.0,33534.46,159.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20414,PAT-10757,78.0,Male,2025-03-06,2025-03-13,Hypertension,Urgent,Cardiology,7.0,12222.6,141.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20093,PAT-10883,49.0,Female,2025-03-07,2025-03-09,Kidney Disease,Elective,Nephrology,2.0,5150.69,143.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20090,PAT-10145,58.0,Male,2025-03-09,2025-03-11,Coronary Artery Disease,Urgent,Cardiology,2.0,5858.02,139.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20206,PAT-10093,60.0,Male,2025-03-10,2025-03-12,Hypertension,Urgent,Cardiology,2.0,3564.07,157.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20599,PAT-10333,2.0,Female,2025-03-10,2025-03-13,Asthma,Emergency,Pulmonology,3.0,4818.79,113.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20752,PAT-10133,91.0,female,2025-03-10,2025-03-13,Pneumonia,Urgent,Pulmonology,3.0,,129.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20806,PAT-10884,24.0,Male,2025-03-10,2025-03-11,Migraine,Elective,Neurology,1.0,1197.57,110.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20252,PAT-10871,37.0,Female,2025-03-12,2025-03-18,Diabetes,Emergency,Endocrinology,6.0,10673.39,144.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20680,PAT-10084,63.0,Male,2025-03-12,2025-03-18,Coronary Artery Disease,Urgent,Cardiology,6.0,16016.35,154.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20835,PAT-10370,33.0,Female,2025-03-12,2025-03-15,Hypertension,Emergency,Cardiology,3.0,4907.84,143.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20566,PAT-10903,53.0,Male,2025-03-14,2025-03-20,Hypertension,Urgent,Cardiology,6.0,8905.78,148.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20676,PAT-10307,27.0,Male,2025-03-14,2025-03-20,Asthma,Emergency,Pulmonology,6.0,13166.64,120.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21027,PAT-10268,75.0,Male,2025-03-16,2025-03-23,Diabetes,Emergency,Endocrinology,7.0,15016.75,151.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-21186,PAT-10860,3.0,Female,2025-03-19,2025-03-20,Migraine,Emergency,Neurology,1.0,2002.02,129.0,No,,SYNTHETIC_DEMO
+ADM-20844,PAT-10877,68.0,Male,2025-03-20,2025-04-01,Coronary Artery Disease,Emergency,Cardiology,12.0,55996.17,151.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20864,PAT-10915,68.0,Other,2025-03-21,2025-03-22,Kidney Disease,Emergency,Emergency Medicine,1.0,3118.27,175.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20234,PAT-10277,74.0,Male,2025-03-22,2025-03-28,Coronary Artery Disease,Emergency,Cardiology,6.0,20800.31,142.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21163,PAT-10578,79.0,Female,2025-03-27,2025-03-28,Diabetes,Elective,Endocrinology,1.0,1345.68,142.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20136,PAT-10418,76.0,Female,2025-03-28,2025-04-11,Kidney Disease,Urgent,Nephrology,14.0,21912.86,148.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20568,PAT-10320,52.0,Female,2025-03-28,2025-03-29,Hypertension,Emergency,Cardiology,1.0,2264.14,155.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20403,PAT-10812,53.0,Male,2025-03-29,2025-04-01,Asthma,Emergency,Emergency Medicine,3.0,5365.98,116.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20518,PAT-10758,29.0,Female,2025-03-29,2025-04-02,Pneumonia,Elective,Pulmonology,4.0,,101.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21060,PAT-10760,66.0,Male,2025-03-29,2025-04-02,Kidney Disease,Emergency,Nephrology,4.0,13341.94,160.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20853,PAT-10254,63.0,male,2025-03-30,2025-04-03,Diabetes,Emergency,Emergency Medicine,4.0,7929.49,142.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20317,PAT-10428,40.0,Female,2025-03-31,2025-04-03,Migraine,Urgent,Neurology,3.0,3688.91,123.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20188,PAT-10903,63.0,Male,2025-04-01,2025-04-11,Coronary Artery Disease,Emergency,Cardiology,10.0,40115.11,152.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21095,PAT-10359,67.0,Female,2025-04-01,2025-04-04,Diabetes,Elective,Endocrinology,3.0,3366.75,146.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20655,PAT-10036,91.0,Male,2025-04-03,2025-04-09,Kidney Disease,Elective,Nephrology,6.0,12059.76,152.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20732,PAT-10227,54.0,Male,2025-04-03,2025-04-08,Osteoarthritis,Elective,Orthopedics,5.0,9564.86,127.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20936,PAT-10570,67.0,Female,2025-04-04,2025-04-09,Hypertension,Emergency,Cardiology,5.0,10269.31,166.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20980,PAT-10707,23.0,Female,2025-04-04,2025-04-10,Hypertension,Urgent,Cardiology,6.0,9718.95,111.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21079,PAT-10185,61.0,Female,2025-04-06,2025-04-12,Kidney Disease,Emergency,Nephrology,6.0,15208.84,133.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21111,PAT-10568,18.0,Male,2025-04-06,2025-04-17,Pneumonia,Emergency,Emergency Medicine,11.0,20311.61,142.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20812,PAT-10002,38.0,Male,2025-04-09,2025-04-11,Asthma,Urgent,Pulmonology,2.0,2314.35,107.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20200,PAT-10735,63.0,Male,2025-04-10,2025-04-14,Coronary Artery Disease,Emergency,Cardiology,4.0,20572.85,151.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20331,PAT-10787,70.0,Female,2025-04-10,2025-04-16,Anemia,Emergency,Emergency Medicine,6.0,7570.77,132.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20748,PAT-10597,59.0,,2025-04-11,2025-04-15,Osteoarthritis,Elective,Orthopedics,4.0,7411.77,120.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21104,PAT-10655,46.0,Female,2025-04-11,,Coronary Artery Disease,Elective,Cardiology,,6331.56,145.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21153,PAT-10070,57.0,Male,2025-04-12,2025-04-15,Hypertension,Emergency,Cardiology,3.0,7108.61,142.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20083,PAT-10857,33.0,Female,2025-04-13,2025-05-01,Kidney Disease,Elective,,18.0,39081.17,141.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20695,PAT-10445,34.0,Male,2025-04-15,2025-04-27,,Emergency,Emergency Medicine,12.0,21809.31,117.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20440,PAT-10705,,Male,2025-04-16,,Diabetes,Elective,Endocrinology,,1479.31,137.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21121,PAT-10811,45.0,Male,2025-04-16,2025-04-18,Hypertension,Urgent,Cardiology,2.0,4042.13,148.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21154,PAT-10425,64.0,Female,2025-04-16,2025-04-18,Osteoarthritis,Elective,Orthopedics,2.0,4446.22,134.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20513,PAT-10563,36.0,Female,2025-04-17,2025-04-24,Appendicitis,Emergency,Emergency Medicine,7.0,25485.59,113.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20731,PAT-10702,23.0,Male,2025-04-19,2025-04-26,Migraine,Urgent,Neurology,7.0,8076.42,119.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-21028,PAT-10290,38.0,Male,2025-04-22,2025-04-23,,Emergency,Cardiology,1.0,2083.38,128.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20492,PAT-10305,53.0,,2025-04-23,2025-05-01,Osteoarthritis,Emergency,Orthopedics,8.0,24340.46,129.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20768,PAT-10447,30.0,Other,2025-04-23,2025-04-24,Asthma,Elective,Pulmonology,1.0,1205.73,118.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21089,PAT-10446,69.0,Female,2025-04-23,2025-04-26,Diabetes,Elective,Endocrinology,3.0,4024.78,153.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20687,PAT-10158,50.0,Female,2025-04-24,2025-05-07,Pneumonia,Elective,Pulmonology,13.0,18579.69,130.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20823,PAT-10448,37.0,Female,2025-04-25,,Asthma,Urgent ,Pulmonology,,1111.14,100.0,,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21195,PAT-10407,25.0,Male,2025-04-26,2025-04-30,,Emergency,Endocrinology,4.0,9180.0,128.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20333,PAT-10391,44.0,Female,2025-04-28,2025-04-30,Pneumonia,Elective,Pulmonology,2.0,3662.2,128.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20250,PAT-10190,52.0,Male,2025-04-29,2025-04-30,Kidney Disease,Emergency,Emergency Medicine,1.0,2749.97,131.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20100,PAT-10709,41.0,Male,2025-04-30,2025-05-16,Kidney Disease,Emergency,Nephrology,16.0,57189.36,122.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20736,PAT-10321,,Female,2025-04-30,2025-05-06,Hypertension,Emergency,Cardiology,6.0,11566.63,157.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20786,PAT-10669,32.0,Male,2025-05-03,2025-05-06,Kidney Disease,Urgent,Nephrology,3.0,9351.78,129.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20407,PAT-10500,72.0,Female,2025-05-09,2025-05-14,Osteoarthritis,Urgent,Orthopedics,5.0,,146.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20487,PAT-10262,45.0,Female,2025-05-09,2025-05-11,Anemia,Emergency,Internal Medicine,2.0,3347.44,131.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20264,PAT-10403,65.0,Female,2025-05-10,2025-05-18,Osteoarthritis,Emergency,Orthopedics,8.0,17655.26,127.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20909,PAT-10810,34.0,Other,2025-05-11,2025-05-13,Anemia,Emergency,Internal Medicine,2.0,3879.9,115.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21042,PAT-10900,25.0,Female,2025-05-11,2025-05-13,Asthma,Emergency,Pulmonology,2.0,3653.5,94.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21143,PAT-10103,55.0,male,2025-05-13,2025-05-15, Anemia ,Elective,Internal Medicine,2.0,2333.35,124.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20143,PAT-10171,23.0,Male,2025-05-14,2025-05-16,Appendicitis,Emergency,General Surgery,2.0,6248.25,115.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21058,PAT-10761,80.0,Female,2025-05-15,2025-05-21,Pneumonia,Urgent,Pulmonology,6.0,11217.34,138.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20631,PAT-10028,77.0,Male,2025-05-16,2025-05-24,Pneumonia,Elective,Pulmonology,8.0,11847.63,136.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20348,PAT-10467,9.0,Female,2025-05-17,2025-05-20,Appendicitis,Urgent,General Surgery,3.0,8078.25,110.0,,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20783,PAT-10221,57.0,Male,2025-05-17,2025-05-20,Osteoarthritis,Urgent,Orthopedics,3.0,6092.45,123.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20992,PAT-10742,66.0,Male,2025-05-17,2025-05-19,Migraine,Urgent,Neurology,2.0,3465.83,130.0,Yes,,SYNTHETIC_DEMO
+ADM-20300,PAT-10353,74.0,Female,2025-05-18,,Coronary Artery Disease,Emergency,Cardiology,,12936.89,159.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-21043,PAT-10873,34.0,Female,2025-05-18,2025-05-24,Appendicitis,Urgent,General Surgery,6.0,16432.51,130.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21171,PAT-10583,68.0,Male,2025-05-18,2025-05-21,Asthma,Emergency,Pulmonology,3.0,6431.14,132.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20111,PAT-10392,60.0,Male,2025-05-19,2025-05-21,Anemia,Emergency,Emergency Medicine,2.0,2921.46,120.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20052,PAT-10009,,Male,2025-05-20,2025-05-24,Pneumonia,Emergency,Pulmonology,4.0,11782.75,135.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20229,PAT-10395,64.0,Male,2025-05-21,2025-05-24, Osteoarthritis ,Elective,Orthopedics,3.0,5192.8,136.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20867,PAT-10911,61.0,Female,2025-05-22,2025-05-23,Coronary Artery Disease,Emergency,Cardiology,1.0,3744.5,,No,CareShield,SYNTHETIC_DEMO
+ADM-20253,PAT-10601,42.0,Male,2025-05-24,2025-05-30,Asthma,Urgent,Pulmonology,6.0,7727.24,103.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20346,PAT-10386,45.0,Other,2025-05-27,2025-05-30,Migraine,Emergency,Neurology,3.0,4060.79,132.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21125,PAT-10016,65.0,Male,2025-05-27,2025-05-29,Migraine,Emergency,Neurology,2.0,2426.16,112.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20866,PAT-10375,30.0,Male,2025-05-30,2025-06-03,Pneumonia,Elective,Pulmonology,4.0,7666.68,103.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20067,PAT-10730,47.0,Female,2025-05-31,2025-06-07,Pneumonia,Elective,Pulmonology,7.0,10558.92,128.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20127,PAT-10276,78.0,Male,2025-05-31,2025-06-02,Hypertension,Elective,Cardiology,2.0,2974.98,147.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20654,PAT-10193,67.0,Male,2025-05-31,2025-06-04,Coronary Artery Disease,Elective,Cardiology,4.0,9412.98,144.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20379,PAT-10226,22.0,,2025-06-08,2025-06-09,Migraine,Urgent,Neurology,1.0,1065.66,112.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20842,PAT-10286,91.0,Male,2025-06-08,2025-06-18,,Urgent,,10.0,22225.91,155.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20455,PAT-10291,58.0,Female,2025-06-09,2025-06-20,Pneumonia,Emergency,Pulmonology,11.0,27207.34,123.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20205,PAT-10783,,Male,2025-06-11,2025-06-18,Anemia,Emergency,Internal Medicine,7.0,11472.7,120.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20930,PAT-10274,45.0,Female,2025-06-11,2025-06-13,Appendicitis,Urgent,General Surgery,2.0,5844.62,121.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20316,PAT-10560,65.0,Female,2025-06-12,2025-06-16,Kidney Disease,Urgent,Nephrology,4.0,12959.54,130.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21189,PAT-10582,38.0,Female,2025-06-12,2025-06-17,Osteoarthritis,Elective,Orthopedics,5.0,8782.09,131.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20828,PAT-10265,59.0,Female,2025-06-14,2025-06-15,Diabetes,Emergency,Endocrinology,1.0,1980.65,131.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20810,PAT-10616,,F,2025-06-15,2025-06-20,Diabetes,Urgent,Endocrinology,5.0,6534.76,131.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21188,PAT-10222,3.0,Female,2025-06-15,2025-06-18,appendicitis,,Emergency Medicine,3.0,9058.03,108.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20760,PAT-10754,82.0,Male,2025-06-16,2025-06-21,Diabetes,Urgent,Endocrinology,5.0,7592.93,141.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20843,PAT-10433,63.0,Female,2025-06-16,,Coronary Artery Disease,Urgent,Cardiology,,25447.36,143.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21191,PAT-10061,47.0,Female,2025-06-17,2025-06-19,Diabetes,Elective,Endocrinology,2.0,2024.04,114.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20650,PAT-10124,43.0,Male,2025-06-19,2025-06-21,Migraine,Urgent,Neurology,2.0,2731.73,121.0,No,,SYNTHETIC_DEMO
+ADM-20505,PAT-10190,82.0,Male,2025-06-21,2025-06-23,Asthma,Emergency,Pulmonology,2.0,4698.79,125.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21101,PAT-10308,71.0,Female,2025-06-21,2025-06-22,Hypertension,Urgent,Cardiology,1.0,1724.2,150.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20673,PAT-10380,78.0,Female,2025-06-23,2025-06-25,Coronary Artery Disease,,Cardiology,2.0,7274.58,152.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20236,PAT-10097,82.0,Male,2025-06-24,2025-06-26,Hypertension,Urgent,Cardiology,2.0,3332.52,138.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21117,PAT-10285,,Female,2025-06-24,2025-06-29,Coronary Artery Disease,Emergency,Cardiology,5.0,15039.75,134.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20769,PAT-10577,53.0,Female,2025-06-25,2025-07-02,Pneumonia,Emergency,Pulmonology,7.0,14087.78,125.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20847,PAT-10004,48.0,Female,2025-06-25,2025-07-01,Kidney Disease,Urgent,Nephrology,6.0,20244.87,137.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20499,PAT-10223,62.0,Female,2025-06-26,2025-06-28,Hypertension,Urgent,Cardiology,2.0,3666.43,,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20739,PAT-10293,55.0,Female,2025-06-28,2025-07-01,osteoarthritis,Urgent,Orthopedics,3.0,6981.62,135.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20780,PAT-10270,36.0,Male,2025-06-28,2025-07-01,Appendicitis,Elective,General Surgery,3.0,7874.37,,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20837,PAT-10532,26.0,Female,2025-06-28,2025-07-01,Asthma,Emergency,Pulmonology,3.0,6054.45,106.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20448,PAT-10403,69.0,Female,2025-06-29,2025-07-01,Osteoarthritis,Emergency,Orthopedics,2.0,4710.6,124.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21070,PAT-10832,63.0,Female,2025-07-01,2025-07-05,Diabetes,Emergency,Endocrinology,4.0,7667.45,150.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20546,PAT-10516,20.0,Male,2025-07-03,2025-07-05,Appendicitis,Urgent,General Surgery,2.0,5412.93,131.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21018,PAT-10405,32.0,Other,2025-07-04,2025-07-09,Hypertension,Emergency,Cardiology,5.0,10995.01,124.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20510,PAT-10377,45.0,Female,2025-07-06,2025-07-09,Kidney Disease,Urgent,Nephrology,3.0,7121.55,126.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20422,PAT-10780,49.0,Female,2025-07-08,2025-07-09,Osteoarthritis,Urgent,Orthopedics,1.0,1937.6,132.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20573,PAT-10093,51.0,Male,2025-07-08,,Pneumonia,Elective,Pulmonology,,12140.66,131.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21108,PAT-10906,29.0,Female,2025-07-08,2025-07-11,Diabetes,Urgent,Endocrinology,3.0,4417.92,123.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20935,PAT-10535,65.0,Male,2025-07-09,2025-07-15,Kidney Disease,Urgent,Nephrology,6.0,15663.73,131.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20932,PAT-10101,40.0,Female,2025-07-11,2025-07-13,Anemia,Urgent,Internal Medicine,2.0,2932.47,136.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20051,PAT-10560,64.0,Female,2025-07-12,2025-07-13,Osteoarthritis,Urgent,Orthopedics,1.0,2290.68,144.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20199,PAT-10230,39.0,Male,2025-07-12,2025-07-14,Anemia,Urgent,Internal Medicine,2.0,2737.19,114.0,No,,SYNTHETIC_DEMO
+ADM-20540,PAT-10054,83.0,Female,2025-07-12,2025-07-18,Hypertension,Emergency,Cardiology,6.0,16667.06,134.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20286,PAT-10567,55.0,Female,2025-07-15,2025-07-18,Hypertension,Emergency,Cardiology,3.0,8599.4,137.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20979,PAT-10410,35.0,Other,2025-07-17,2025-07-18,Appendicitis,Urgent,General Surgery,1.0,3176.08,115.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20432,PAT-10495,38.0,Female,2025-07-18,2025-07-26,Osteoarthritis,Emergency,Orthopedics,8.0,18776.4,119.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20027,PAT-10761,79.0,Female,2025-07-20,2025-07-25,Hypertension,Elective,Cardiology,5.0,8102.85,151.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21099,PAT-10220,76.0,Male,2025-07-25,2025-08-01,Kidney Disease,Elective,Nephrology,7.0,17594.66,156.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21094,PAT-10036,72.0,Male,2025-07-26,2025-08-01,Hypertension,Emergency,Cardiology,6.0,11258.19,143.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20089,PAT-10346,75.0,Female,2025-07-27,2025-08-02,Diabetes,Emergency,Endocrinology,6.0,14662.42,142.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20011,PAT-10497,77.0,Male,2025-07-29,2025-08-04,Osteoarthritis,Emergency,Orthopedics,6.0,18127.73,149.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20341,PAT-10456,41.0,Male,2025-07-29,2025-08-01,Diabetes,Elective,Endocrinology,3.0,5204.39,132.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20723,PAT-10284,39.0,Male,2025-07-29,2025-07-31,Appendicitis,Elective,General Surgery,2.0,5233.74,121.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20357,PAT-10123,52.0,Male,2025-07-30,2025-08-01,Diabetes,,,2.0,3696.68,128.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-20285,PAT-10286,65.0,Male,2025-07-31,2025-08-06,Diabetes,Emergency,Endocrinology,6.0,11915.98,138.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20674,PAT-10516,44.0,male,2025-07-31,2025-08-09,Diabetes,Emergency,Endocrinology,9.0,20313.72,121.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20895,PAT-10328,49.0,Female,2025-08-01,2025-08-04,Kidney Disease,Emergency,Nephrology,3.0,11610.96,136.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20094,PAT-10666,67.0,Female,2025-08-02,2025-08-07,Pneumonia,Elective,Pulmonology,5.0,10680.01,128.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20500,PAT-10327,44.0,Female,2025-08-02,2025-08-05,Diabetes,Urgent,Endocrinology,3.0,4981.23,125.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20392,PAT-10671,51.0,Male,2025-08-03,2025-08-04,Asthma,Urgent,Pulmonology,1.0,1599.1,122.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20693,PAT-10931,54.0,Male,2025-08-03,2025-08-09,Kidney Disease,Elective,Nephrology,6.0,11008.37,146.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20974,PAT-10947,60.0,Female,2025-08-03,2025-08-05,Diabetes,Urgent,Endocrinology,2.0,3713.67,155.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20668,PAT-10470,71.0,Female,2025-08-04,2025-08-06,Osteoarthritis,Urgent,Orthopedics,2.0,,142.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20007,PAT-10827,72.0,Female,2025-08-06,2025-08-26,Pneumonia,Emergency,Pulmonology,20.0,44522.88,136.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20586,PAT-10582,38.0,Female,2025-08-07,2025-08-12,Hypertension,Urgent,Cardiology,5.0,10627.28,142.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21184,PAT-10745,53.0,Female,2025-08-07,2025-08-12,Anemia,Elective,Internal Medicine,5.0,6333.73,104.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21081,PAT-10948,2.0,Female,2025-08-08,2025-08-14,Coronary Artery Disease,Emergency,Cardiology,6.0,21977.87,122.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20186,PAT-10156,57.0,Female,2025-08-09,2025-08-24,Kidney Disease,Emergency,Emergency Medicine,15.0,43463.12,137.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20672,PAT-10643,77.0,Male,2025-08-09,2025-08-10,Osteoarthritis,Urgent,Orthopedics,1.0,2622.45,138.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-21172,PAT-10105,50.0,Female,2025-08-09,2025-08-12,Appendicitis,Elective,General Surgery,3.0,8085.16,129.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20149,PAT-10007,70.0,F,2025-08-10,2025-08-13,Hypertension,Emergency,Cardiology,3.0,7875.08,172.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20743,PAT-10436,56.0,Male,2025-08-10,2025-08-13,Hypertension,Emergency,Cardiology,3.0,4913.11,151.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21072,PAT-10919,86.0,Male,2025-08-10,2025-08-20,Diabetes,Emergency,Endocrinology,10.0,17286.2,148.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20056,PAT-10140,3.0,Male,2025-08-11,2025-08-12,Migraine,Urgent,Neurology,1.0,1046.2,98.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20304,PAT-10419,,Male,2025-08-11,2025-08-13,Osteoarthritis,EMERGENCY,Emergency Medicine,2.0,6101.45,135.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20956,PAT-10335,65.0,Male,2025-08-12,2025-08-16,Osteoarthritis,Emergency,Orthopedics,4.0,8913.72,116.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20887,PAT-10463,22.0,female,2025-08-13,2025-08-15,Appendicitis,Urgent,General Surgery,2.0,5525.56,124.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20374,PAT-10469,67.0,Male,14/08/2025,2025-08-21,Kidney Disease,Emergency,Nephrology,7.0,21340.78,151.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20535,PAT-10902,73.0,Male,2025-08-16,2025-08-18,Coronary Artery Disease,Urgent,Cardiology,2.0,5328.3,152.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20885,PAT-10305,29.0,Female,2025-08-16,2025-08-17,Appendicitis,Emergency,General Surgery,1.0,3928.16,112.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20905,PAT-10498,47.0,Female,2025-08-16,2025-08-17,Hypertension,Urgent,Cardiology,1.0,1620.33,148.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20656,PAT-10504,71.0,Female,2025-08-17,2025-08-27,Kidney Disease,,Nephrology,10.0,28080.17,141.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20765,PAT-10083,71.0,Female,2025-08-17,2025-08-21,Osteoarthritis,Urgent,Orthopedics,4.0,9072.05,109.0,,MediPrime,SYNTHETIC_DEMO
+ADM-20262,PAT-10876,28.0,Female,2025-08-18,2025-08-20,Appendicitis,Emergency,General Surgery,2.0,7518.23,117.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20241,PAT-10572,60.0,Female,2025-08-21,2025-08-23,Diabetes,Emergency,Emergency Medicine,2.0,4122.18,125.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20970,PAT-10117,55.0,Female,2025-08-21,2025-08-23,Coronary Artery Disease,Emergency,Cardiology,2.0,6866.25,145.0,,MediPrime,SYNTHETIC_DEMO
+ADM-21187,PAT-10259,72.0,Male,2025-08-21,2025-08-24,Coronary Artery Disease,Urgent,Cardiology,3.0,6714.7,154.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20324,PAT-10087,76.0,Female,2025-08-22,2025-08-27,,Emergency,Emergency Medicine,5.0,16041.84,165.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20595,PAT-10885,47.0,Male,2025-08-22,2025-08-27,Diabetes,Urgent,Endocrinology,5.0,5437.64,136.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20057,PAT-10955,53.0,female,2025-08-24,2025-08-25,Anemia,Emergency,Internal Medicine,1.0,1829.74,138.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21068,PAT-10013,57.0,,2025-08-24,2025-08-27,Osteoarthritis,Elective,Orthopedics,3.0,5655.89,128.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20549,PAT-10452,28.0,Female,2025-08-26,2025-08-29,Appendicitis,Urgent,General Surgery,3.0,7247.72,92.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21051,PAT-10688,60.0,Female,2025-08-26,2025-09-10,Kidney Disease,Emergency,Emergency Medicine,15.0,43998.36,129.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20437,PAT-10204,63.0,Male,2025-08-27,2025-09-05,Osteoarthritis,Urgent,Orthopedics,9.0,20271.06,142.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20439,PAT-10031,91.0,Female,2025-08-27,2025-08-29,Kidney Disease,Urgent,Nephrology,2.0,6186.59,157.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20069,PAT-10463,1.0,Female,2025-08-31,2025-09-07,Asthma,Emergency,Pulmonology,7.0,10795.78,105.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20080,PAT-10218,44.0,Male,2025-08-31,2025-09-05,Pneumonia,Emergency,Emergency Medicine,5.0,13144.57,119.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20299,PAT-10273,73.0,Male,2025-09-01,2025-09-06,Hypertension,Elective,Cardiology,5.0,7564.29,150.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21124,PAT-10571,12.0,Male,2025-09-01,,Kidney Disease,Elective,Nephrology,,8996.48,120.0,No,,SYNTHETIC_DEMO
+ADM-21076,PAT-10869,70.0,Male,2025-09-04,2025-09-07,Osteoarthritis,Emergency,Orthopedics,3.0,9706.19,148.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20423,PAT-10554,53.0,Female,2025-09-06,2025-09-07,Pneumonia,Emergency,Emergency Medicine,1.0,2441.12,147.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20307,PAT-10417,20.0,Male,2025-09-07,2025-09-13,Asthma,Urgent,Pulmonology,6.0,6555.09,121.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20589,PAT-10052,31.0,Male,2025-09-07,2025-09-09,Anemia,Elective,Internal Medicine,2.0,2001.54,108.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20547,PAT-10183,78.0,Female,2025-09-08,2025-09-14,Diabetes,Emergency,Endocrinology,6.0,12094.08,141.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21134,PAT-10493,77.0,Female,2025-09-08,2025-09-11,Coronary Artery Disease,Emergency,Emergency Medicine,3.0,11257.86,141.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21003,PAT-10345,5.0,Female,2025-09-10,2025-09-12,Hypertension,Urgent,Cardiology,2.0,3798.27,120.0,No,,SYNTHETIC_DEMO
+ADM-21126,PAT-10742,66.0,Male,2025-09-10,2025-09-12,Pneumonia,Urgent,Pulmonology,2.0,3344.71,137.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21144,PAT-10733,70.0,Male,2025-09-10,2025-09-21,Coronary Artery Disease,Elective,Cardiology,11.0,24710.85,136.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20135,PAT-10603,60.0,Female,2025-09-11,2025-09-12,Osteoarthritis,Elective,Orthopedics,1.0,2413.59,128.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20114,PAT-10358,48.0,Female,2025-09-14,2025-09-16,Anemia,Elective,Internal Medicine,2.0,2543.11,141.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21098,PAT-10451,8.0,Male,2025-09-14,2025-09-28,Coronary Artery Disease,Emergency,Cardiology,14.0,53280.06,122.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20664,PAT-10295,39.0,Female,2025-09-16,2025-09-20,Pneumonia,Emergency,Pulmonology,4.0,11464.3,111.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21107,PAT-10638,33.0,FEMALE,2025-09-17,2025-09-23,Coronary Artery Disease,Emergency,Cardiology,6.0,27071.98,140.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21132,PAT-10695,53.0,Female,2025-09-17,2025-09-18,Asthma,Elective,Pulmonology,1.0,1582.44,122.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20669,PAT-10397,45.0,Female,2025-09-20,2025-09-23,Appendicitis,Urgent,General Surgery,3.0,8076.91,131.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21129,PAT-10402,55.0,Female,2025-09-20,2025-09-23,Diabetes,Emergency,Endocrinology,3.0,6233.37,129.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21198,PAT-10534,50.0,Female,2025-09-21,2025-09-27,Diabetes,Elective,Endocrinology,6.0,8834.84,136.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20047,PAT-10882,73.0,Female,2025-09-22,2025-09-24,,Emergency,Emergency Medicine,2.0,6440.93,121.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20718,PAT-10101,26.0,Female,2025-09-22,2025-09-30,Appendicitis,Emergency,General Surgery,8.0,25735.15,103.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20230,PAT-10125,39.0,Male,2025-09-23,2025-09-26,diabetes,Urgent,Endocrinology,3.0,4419.0,142.0,Yes,Self-Pay,SYNTHETIC_DEMO
+ADM-21004,PAT-10859,27.0,Male,2025-09-24,2025-10-02,Diabetes,Emergency,Endocrinology,8.0,13524.31,110.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20381,PAT-10559,66.0,Female,2025-09-25,2025-09-29,Hypertension,Urgent,Cardiology,4.0,7127.14,176.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20614,PAT-10768,47.0,Male,2025-09-25,2025-09-27,Hypertension,Urgent,Cardiology,2.0,4321.37,137.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21090,PAT-10485,,Male,2025-09-25,2025-09-27,Pneumonia,Elective,Pulmonology,2.0,4204.55,125.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21162,PAT-10243,70.0,Male,2025-09-25,2025-09-29,Diabetes,Elective,Endocrinology,4.0,4803.42,142.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21057,PAT-10172,56.0,Female,2025-09-26,2025-09-28,Hypertension,Emergency,Cardiology,2.0,3968.03,150.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20163,PAT-10100,14.0,Female,2025-09-27,2025-10-01,Appendicitis,Emergency,Emergency Medicine,4.0,10898.6,126.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20751,PAT-10306,72.0,Male,2025-09-27,2025-10-10,Diabetes,Emergency,Emergency Medicine,13.0,21305.94,124.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20886,PAT-10351,51.0,Female,2025-09-27,2025-09-29,Hypertension,Emergency,Cardiology,2.0,4293.8,139.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20380,PAT-10368,58.0,Female,2025-09-28,2025-09-29,Anemia,Elective,Internal Medicine,1.0,1289.94,,No,MediPrime,SYNTHETIC_DEMO
+ADM-21139,PAT-10773,72.0,Female,2025-09-28,2025-10-02,Hypertension,Emergency,Cardiology,4.0,6846.6,161.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20997,PAT-10165,73.0,Female,2025-09-30,2025-10-05,Diabetes,Emergency,Endocrinology,5.0,10516.05,139.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20062,PAT-10759,50.0,Male,2025-10-01,2025-10-02,Migraine,Urgent,Neurology,1.0,1045.75,134.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20132,PAT-10378,53.0,Male,2025-10-01,2025-10-04,Hypertension,Emergency,Cardiology,3.0,6404.87,146.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20529,PAT-10038,36.0,Male,2025-10-01,2025-10-07,Hypertension,Emergency,Cardiology,6.0,13811.41,159.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20421,PAT-10245,43.0,Female,2025-10-04,2025-10-05,Migraine,Elective,Neurology,1.0,1078.74,133.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20319,PAT-10676,23.0,Male,2025-10-05,2025-10-09,Anemia,Emergency,Internal Medicine,4.0,8109.42,98.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20024,PAT-10347,20.0,Female,2025-10-06,2025-10-07,Asthma,Elective,Pulmonology,1.0,1193.38,111.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20728,PAT-10675,55.0,Female,2025-10-06,2025-10-12,,Urgent,,6.0,18082.18,153.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20465,PAT-10683,41.0,Male,2025-10-07,2025-10-10,Anemia,Emergency,Internal Medicine,3.0,5312.02,105.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20764,PAT-10910,12.0,Male,2025-10-07,2025-10-09,Asthma,,Pulmonology,2.0,2100.34,119.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20002,PAT-10196,53.0,Male,2025-10-08,2025-10-13,Kidney Disease,Emergency,Nephrology,5.0,14267.34,122.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20155,PAT-10503,53.0,Female,2025-10-09,2025-10-10,Diabetes,Elective,Endocrinology,1.0,1287.8,146.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20755,PAT-10363,57.0,Male,2025-10-13,2025-10-19,Pneumonia,Emergency,Pulmonology,6.0,14841.88,126.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20756,PAT-10519,71.0,Male,2025-10-14,2025-10-16,Hypertension,Emergency,Cardiology,2.0,4905.42,161.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20961,PAT-10717,46.0,Female,2025-10-15,2025-10-16,Diabetes,Emergency,Emergency Medicine,1.0,1865.2,154.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20489,PAT-10609,16.0,Female,2025-10-16,2025-10-18,Appendicitis,Elective,General Surgery,2.0,4663.19,99.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20608,PAT-10771,75.0,Male,2025-10-16,2025-10-19,Hypertension,Emergency,Cardiology,3.0,5534.0,149.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20790,PAT-10658,66.0,Male,2025-10-16,2025-10-22,Coronary Artery Disease,Emergency,Emergency Medicine,6.0,22551.76,146.0,,MediPrime,SYNTHETIC_DEMO
+ADM-20825,PAT-10812,64.0,Male,2025-10-18,2025-10-21,Diabetes,Urgent,Endocrinology,3.0,5366.77,130.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20855,PAT-10478,82.0,Female,2025-10-18,2025-10-23,Kidney Disease,Emergency,Nephrology,5.0,16017.01,137.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-21164,PAT-10216,35.0,Female,2025-10-18,2025-10-25,Kidney Disease,Emergency,Nephrology,7.0,25118.34,142.0,Yes,WellGuard,SYNTHETIC_DEMO
+ADM-20485,PAT-10211,32.0,,2025-10-19,2025-10-24,Anemia,Emergency,Internal Medicine,5.0,7752.67,108.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20965,PAT-10725,80.0,Male,2025-10-19,2025-10-20,Migraine,Elective,,1.0,938.75,130.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20214,PAT-10170,25.0,Female,2025-10-20,2025-10-24,Appendicitis,Emergency,Emergency Medicine,4.0,11221.71,119.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20562,PAT-10420,69.0,Female,2025-10-26,2025-10-30,Hypertension,Elective,Cardiology,4.0,5839.6,142.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20314,PAT-10304,47.0,Female,2025-10-28,2025-10-29,Migraine,Urgent,Neurology,1.0,1313.85,114.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20926,PAT-10849,41.0,Male,2025-10-28,2025-10-30,Pneumonia,Urgent,Pulmonology,2.0,,143.0,No,,SYNTHETIC_DEMO
+ADM-20632,PAT-10848,44.0,Female,2025-10-29,2025-11-01,Asthma,Elective,Pulmonology,3.0,3427.12,113.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20183,PAT-10625,5.0,Female,2025-10-30,2025-11-02,Asthma,Emergency,Pulmonology,3.0,4743.65,101.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20081,PAT-10839,76.0,Male,2025-10-31,2025-11-03,Coronary Artery Disease,Emergency,Cardiology,3.0,9727.51,156.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20873,PAT-10258,,Male,2025-11-01,2025-11-07,Kidney Disease,Urgent,Nephrology,6.0,11492.92,142.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20986,PAT-10324,19.0,Female,2025-11-01,2025-11-02,Appendicitis,Emergency,General Surgery,1.0,2249.26,94.0,No,,SYNTHETIC_DEMO
+ADM-20389,PAT-10569,47.0,Male,2025-11-02,2025-11-04,Asthma,Elective,Pulmonology,2.0,2283.69,125.0,No,,SYNTHETIC_DEMO
+ADM-20256,PAT-10864,66.0,Female,2025-11-06,2025-11-09,Hypertension,Urgent,Cardiology,3.0,5745.5,155.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20516,PAT-10471,54.0,Male,2025-11-07,2025-11-08,Asthma,Emergency,Emergency Medicine,1.0,2350.71,133.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20829,PAT-10421,18.0,Female,2025-11-08,2025-11-11,pneumonia,Emergency,Pulmonology,3.0,5263.9,112.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20544,PAT-10514,25.0,Male,2025-11-09,2025-11-14,Pneumonia,Emergency,Pulmonology,5.0,13365.91,110.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20766,PAT-10585,53.0,Female,2025-11-09,2025-11-11,Diabetes,Emergency,Emergency Medicine,2.0,4791.24,136.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21136,PAT-10098,66.0,Male,2025-11-09,2025-11-18,Hypertension,Emergency,Cardiology,9.0,17343.27,145.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20160,PAT-10795,62.0,Male,2025-11-11,2025-11-15,Pneumonia,Emergency,Pulmonology,4.0,9082.45,152.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21148,PAT-10675,56.0,Female,2025-11-11,2025-11-13,Diabetes,Emergency,Endocrinology,2.0,3670.42,158.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20929,PAT-10225,65.0,Male,2025-11-12,2025-11-21,Kidney Disease,Urgent,Nephrology,9.0,23733.6,164.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20194,PAT-10331,73.0,Female,2025-11-13,2025-11-15,Hypertension,Urgent,Cardiology,2.0,3868.52,150.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20514,PAT-10549,28.0,Female,2025-11-14,2025-11-17,Asthma,Elective,Pulmonology,3.0,3792.29,134.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20022,PAT-10202,37.0,Female,2025-11-16,2025-11-20,Asthma,Emergency,Pulmonology,4.0,9358.64,114.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20613,PAT-10039,36.0,Male,2025-11-16,2025-11-19,,Elective,General Surgery,3.0,6585.31,117.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20818,PAT-10838,83.0,Other,2025-11-18,2025-11-23,Hypertension,Emergency,Emergency Medicine,5.0,9331.77,152.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20845,PAT-10845,44.0,male,2025-11-18,2025-11-20,Migraine,Emergency,Emergency Medicine,2.0,2486.64,122.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20839,PAT-10240,18.0,Male,2025-11-20,2025-11-29,Pneumonia,Emergency,Pulmonology,9.0,20149.74,127.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20941,PAT-10374,61.0,Male,2025-11-20,2025-11-22,Hypertension,Elective,Cardiology,2.0,2740.25,153.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20185,PAT-10491,47.0,Female,2025-11-21,2025-11-25,Appendicitis,Urgent,General Surgery,4.0,13200.31,136.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20897,PAT-10750,60.0,Female,2025-11-22,2025-11-28,Coronary Artery Disease,Emergency,Cardiology,6.0,16045.25,137.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20827,PAT-10789,49.0,Female,2025-11-25,2025-11-29,Pneumonia,Emergency,Pulmonology,4.0,7748.34,133.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21150,PAT-10480,35.0,Male,2025-11-26,2025-11-30,Diabetes,Elective,Endocrinology,4.0,7019.0,136.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21149,PAT-10026,36.0,Male,2025-11-27,2025-11-28,Migraine,Urgent,Neurology,1.0,1534.64,121.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20671,PAT-10733,46.0,Male,2025-11-29,2025-11-30,Asthma,Urgent,Pulmonology,1.0,1475.14,115.0,,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20681,PAT-10086,26.0,Male,2025-11-30,2025-12-01,Asthma,Elective,Pulmonology,1.0,1135.53,122.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20947,PAT-10526,25.0,Male,2025-11-30,2025-12-02,Migraine,Emergency,Neurology,2.0,3891.77,112.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20010,PAT-10823,80.0,Male,2025-12-02,2025-12-05,Hypertension,Urgent ,Cardiology,3.0,5526.58,,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20530,PAT-10107,49.0,Male,2025-12-03,2025-12-08,Appendicitis,Emergency,General Surgery,5.0,17974.31,124.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20596,PAT-10256,71.0,Female,2025-12-03,2025-12-04,Hypertension,Elective,Cardiology,1.0,2019.06,163.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20101,PAT-10523,74.0,Male,2025-12-07,2025-12-10,Coronary Artery Disease,Urgent,Cardiology,3.0,6986.99,,No,,SYNTHETIC_DEMO
+ADM-20354,PAT-10622,43.0,Female,2025-12-10,2025-12-13,Migraine,Emergency,Emergency Medicine,3.0,4593.65,111.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20450,PAT-10082,61.0,Male,2025-12-10,2025-12-18,Diabetes,Urgent,Endocrinology,8.0,8644.99,126.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-21113,PAT-10814,20.0,Female,2025-12-11,2025-12-14,Appendicitis,Emergency,General Surgery,3.0,9730.1,123.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20977,PAT-10778,42.0,Male,2025-12-12,2025-12-14,Migraine,Emergency,Neurology,2.0,3002.23,130.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20475,PAT-10793,26.0,Male,2025-12-14,2025-12-17,Anemia,Urgent,Internal Medicine,3.0,5446.73,110.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20683,PAT-10219,25.0,Female,2025-12-16,2025-12-19,Migraine,Urgent,Neurology,3.0,3641.46,92.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20793,PAT-10892,81.0,Female,2025-12-16,2025-12-20,Pneumonia,Urgent,Pulmonology,4.0,6719.41,152.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20916,PAT-10055,72.0,Female,2025-12-18,2026-01-02,Pneumonia,Emergency,Emergency Medicine,15.0,,139.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20158,PAT-10099,31.0,Male,2025-12-19,2025-12-21,Appendicitis,Elective,General Surgery,2.0,6355.08,127.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20344,PAT-10887,27.0,Male,2025-12-20,2025-12-24,Pneumonia,Elective,Pulmonology,4.0,5045.27,125.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20003,PAT-10613,59.0,,2025-12-22,2026-01-06,Pneumonia,Emergency,Emergency Medicine,15.0,30325.87,120.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20495,PAT-10794,39.0,Male,2025-12-25,2025-12-26, Appendicitis ,Emergency,General Surgery,1.0,,143.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20561,PAT-10499,27.0,Male,2025-12-25,2025-12-28,Asthma,Urgent,Pulmonology,3.0,3358.65,96.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20697,PAT-10318,46.0,Female,2025-12-25,2026-01-01,Pneumonia,Emergency,Pulmonology,7.0,15802.56,150.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21182,PAT-10375,,,2025-12-25,2025-12-30,Kidney Disease,Urgent,Nephrology,5.0,15900.27,141.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21181,PAT-10126,76.0,Female,2025-12-26,2025-12-31,Osteoarthritis,Emergency,Orthopedics,5.0,17924.29,135.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20046,PAT-10234,,Female,2025-12-28,2025-12-29,Asthma,Elective,Pulmonology,1.0,1209.23,109.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20085,PAT-10593,51.0,Male,2025-12-28,2025-12-30,Osteoarthritis,Urgent,Orthopedics,2.0,4065.19,,No,CareShield,SYNTHETIC_DEMO
+ADM-20772,PAT-10949,62.0,Female,2025-12-28,2025-12-31,Osteoarthritis,Urgent,Orthopedics,3.0,5775.11,126.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21118,PAT-10699,66.0,Female,2025-12-28,2025-12-30,Diabetes,Urgent,Endocrinology,2.0,2501.37,144.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20182,PAT-10267,68.0,Male,2025-12-29,2025-12-31,Kidney Disease,Elective,Nephrology,2.0,4287.52,137.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20446,PAT-10010,72.0,Male,2025-12-30,2025-12-31,Coronary Artery Disease,Urgent,Cardiology,1.0,2814.69,135.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20707,PAT-10805,31.0,Male,2025-12-30,2025-12-31,Migraine,Emergency,Neurology,1.0,1547.34,112.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20880,PAT-10715,59.0,Female,2025-12-30,2026-01-01,Osteoarthritis,Urgent,Orthopedics,2.0,4772.2,124.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20290,PAT-10257,44.0,Female,2025-12-31,2026-01-01,Asthma,Emergency,Emergency Medicine,1.0,1935.99,107.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20977,PAT-10778,42.0,Male,2025-12-12,2025-12-14,Migraine,Emergency,Neurology,2.0,3002.23,130.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20350,PAT-10815,64.0,Male,2025-01-27,2025-01-30,Diabetes,Elective,Endocrinology,3.0,4270.03,126.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20107,PAT-10338,73.0,Female,2023-04-05,2023-04-11,Coronary Artery Disease,Emergency,Cardiology,6.0,26210.36,168.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20326,PAT-10617,67.0,Female,2024-01-10,2024-01-16,Kidney Disease,Elective,Nephrology,6.0,16273.13,153.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21039,PAT-10826,,Male,2023-02-22,2023-02-24,Diabetes,Urgent,Endocrinology,2.0,3127.03,144.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20728,PAT-10675,55.0,Female,2025-10-06,2025-10-12,,Urgent,,6.0,18082.18,153.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-21037,PAT-10723,47.0,Male,2023-10-15,2023-10-18,kidney disease,Emergency,Nephrology,3.0,9882.95,134.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-21043,PAT-10873,34.0,Female,2025-05-18,2025-05-24,Appendicitis,Urgent,General Surgery,6.0,16432.51,130.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20368,PAT-10585,59.0,Female,2023-12-21,2023-12-22,Asthma,Emergency,Pulmonology,1.0,1734.7,148.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20801,PAT-10437,66.0,Male,2025-01-17,2025-01-21,Diabetes,Emergency,Emergency Medicine,4.0,8151.57,121.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20581,PAT-10279,75.0,Female,2024-12-22,2024-12-27,Hypertension,Emergency,Emergency Medicine,5.0,9403.41,137.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20585,PAT-10507,51.0,Male,2023-02-10,2023-02-14,Asthma,Urgent,Pulmonology,4.0,6244.71,138.0,No,CareShield,SYNTHETIC_DEMO
+ADM-21103,PAT-10739,25.0,Male,2023-02-16,2023-02-19,Pneumonia,Emergency,Emergency Medicine,3.0,7262.0,134.0,No,Self-Pay,SYNTHETIC_DEMO
+ADM-20978,PAT-10251,67.0,Female,2025-01-11,2025-01-18,Diabetes,Emergency,Endocrinology,7.0,11719.54,128.0,,WellGuard,SYNTHETIC_DEMO
+ADM-20116,PAT-10835,42.0,Female,2023-08-01,2023-08-04,Migraine,Emergency,Neurology,3.0,3504.71,106.0,,WellGuard,SYNTHETIC_DEMO
+ADM-20919,PAT-10927,89.0,Male,2023-06-09,2023-06-12,Kidney Disease,Emergency,Nephrology,3.0,9162.66,144.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20376,PAT-10904,76.0,Female,2024-03-27,2024-04-07,Coronary Artery Disease,Emergency,Cardiology,11.0,33369.72,166.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20517,PAT-10288,41.0,Male,2024-11-13,2024-11-17,Pneumonia,Emergency,Pulmonology,4.0,7985.82,114.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21138,PAT-10231,36.0,Male,2025-01-02,2025-01-05,Appendicitis,Emergency,Emergency Medicine,3.0,7924.96,125.0,Yes,CareShield,SYNTHETIC_DEMO
+ADM-20028,PAT-10866,25.0,Female,2023-12-29,2024-01-01,Appendicitis,Elective,General Surgery,3.0,7354.05,140.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21030,PAT-10426,48.0,Female,2023-11-29,2023-12-05,,Emergency,Cardiology,6.0,15737.54,124.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-21000,PAT-10533,43.0,Male,2024-06-04,2024-06-05,Migraine,Emergency,Neurology,1.0,1907.09,104.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20457,PAT-10387,,Female,2024-08-24,2024-08-28,Kidney Disease,Emergency,Nephrology,4.0,14409.53,123.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20334,PAT-10718,43.0,Male,2023-11-01,2023-11-09,Pneumonia,Elective,Pulmonology,8.0,15569.11,140.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20870,PAT-10830,38.0,Male,2023-04-16,2023-04-17,Migraine,Elective,Neurology,1.0,1373.88,112.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20382,PAT-10098,61.0,Male,2023-09-03,2023-09-07,Kidney Disease,Elective,Nephrology,4.0,,144.0,No,,SYNTHETIC_DEMO
+ADM-21074,PAT-10836,33.0,Female,2024-08-24,,Hypertension,Urgent,Cardiology,,,139.0,No,CareShield,SYNTHETIC_DEMO
+ADM-20293,PAT-10882,,Female,2024-04-29,2024-05-04,Hypertension,Emergency,Cardiology,5.0,12263.44,155.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20294,PAT-10102,95.0,Female,2023-11-14,2023-11-25,Pneumonia,Emergency,Pulmonology,11.0,20688.81,159.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20312,PAT-10249,23.0,Male,2024-05-25,,Migraine,,Neurology,,2832.55,132.0,No,PublicHealth Plan,SYNTHETIC_DEMO
+ADM-20181,PAT-10247,41.0,Female,2023-12-05,2023-12-08,Migraine,Emergency,Neurology,3.0,4591.62,110.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20480,PAT-10846,85.0,Female,2025-02-25,2025-02-28,Coronary Artery Disease,Emergency,Emergency Medicine,3.0,,149.0,Yes,MediPrime,SYNTHETIC_DEMO
+ADM-20501,PAT-10264,55.0,Male,2024-09-09,2024-09-10,Hypertension,Emergency,Emergency Medicine,1.0,2336.51,164.0,No,MediPrime,SYNTHETIC_DEMO
+ADM-20208,PAT-10453,76.0,Female,2024-10-13,2024-10-16,Diabetes,Urgent,Endocrinology,3.0,5276.0,152.0,No,WellGuard,SYNTHETIC_DEMO
+ADM-20619,PAT-10737,69.0,Male,2023-11-17,2023-11-19,Hypertension,Elective,Cardiology,2.0,2985.54,154.0,Yes,PublicHealth Plan,SYNTHETIC_DEMO
